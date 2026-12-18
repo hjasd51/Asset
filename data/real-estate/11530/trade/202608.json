@@ -1,5 +1,35 @@
 [
   {
+    "name": "현대",
+    "district": "개봉동",
+    "area_m2": 84.99,
+    "floor": 21,
+    "price_10k": 107000,
+    "deal_date": "2026-08-08",
+    "build_year": 2001,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "청구",
+    "district": "고척동",
+    "area_m2": 114.12,
+    "floor": 17,
+    "price_10k": 84000,
+    "deal_date": "2026-08-10",
+    "build_year": 1999,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "보광",
+    "district": "구로동",
+    "area_m2": 66.42,
+    "floor": 2,
+    "price_10k": 76500,
+    "deal_date": "2026-08-30",
+    "build_year": 1984,
+    "deal_type": "중개거래"
+  },
+  {
     "name": "보광",
     "district": "구로동",
     "area_m2": 84.51,
@@ -450,6 +480,16 @@
     "deal_type": "중개거래"
   },
   {
+    "name": "중앙하이츠",
+    "district": "구로동",
+    "area_m2": 70.52,
+    "floor": 13,
+    "price_10k": 79000,
+    "deal_date": "2026-08-27",
+    "build_year": 1987,
+    "deal_type": "중개거래"
+  },
+  {
     "name": "성락",
     "district": "구로동",
     "area_m2": 57.33,
@@ -497,6 +537,26 @@
     "price_10k": 84000,
     "deal_date": "2026-08-13",
     "build_year": 2000,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "신도림2차푸르지오",
+    "district": "신도림동",
+    "area_m2": 84.62,
+    "floor": 5,
+    "price_10k": 125000,
+    "deal_date": "2026-08-26",
+    "build_year": 2008,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "한일유앤아이",
+    "district": "구로동",
+    "area_m2": 84.962,
+    "floor": 3,
+    "price_10k": 71000,
+    "deal_date": "2026-08-24",
+    "build_year": 2006,
     "deal_type": "중개거래"
   },
   {
@@ -1140,6 +1200,16 @@
     "deal_type": "중개거래"
   },
   {
+    "name": "삼환로즈빌",
+    "district": "고척동",
+    "area_m2": 84.994,
+    "floor": 22,
+    "price_10k": 77000,
+    "deal_date": "2026-08-04",
+    "build_year": 2004,
+    "deal_type": "직거래"
+  },
+  {
     "name": "벽산",
     "district": "고척동",
     "area_m2": 84.878,
@@ -1337,6 +1407,16 @@
     "price_10k": 189000,
     "deal_date": "2026-08-12",
     "build_year": 2003,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "대림2",
+    "district": "신도림동",
+    "area_m2": 84.95,
+    "floor": 23,
+    "price_10k": 151700,
+    "deal_date": "2026-08-12",
+    "build_year": 2001,
     "deal_type": "중개거래"
   },
   {

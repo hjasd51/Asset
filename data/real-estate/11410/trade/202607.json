@@ -1,5 +1,25 @@
 [
   {
+    "name": "동부센트레빌",
+    "district": "냉천동",
+    "area_m2": 114.92,
+    "floor": 2,
+    "price_10k": 124000,
+    "deal_date": "2026-07-16",
+    "build_year": 2002,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "연희파크푸르지오",
+    "district": "연희동",
+    "area_m2": 84.8003,
+    "floor": 8,
+    "price_10k": 128700,
+    "deal_date": "2026-07-28",
+    "build_year": 2018,
+    "deal_type": "중개거래"
+  },
+  {
     "name": "신촌푸르지오",
     "district": "북아현동",
     "area_m2": 59.8802,
@@ -1240,6 +1260,16 @@
     "deal_type": "중개거래"
   },
   {
+    "name": "풍림1차",
+    "district": "홍은동",
+    "area_m2": 56.61,
+    "floor": 3,
+    "price_10k": 52000,
+    "deal_date": "2026-07-17",
+    "build_year": 1988,
+    "deal_type": "중개거래"
+  },
+  {
     "name": "반석블레스",
     "district": "홍은동",
     "area_m2": 59.98,
@@ -2090,6 +2120,16 @@
     "deal_type": "중개거래"
   },
   {
+    "name": "DMC현대아파트",
+    "district": "북가좌동",
+    "area_m2": 55.47,
+    "floor": 7,
+    "price_10k": 70000,
+    "deal_date": "2026-07-04",
+    "build_year": 2000,
+    "deal_type": "중개거래"
+  },
+  {
     "name": "DMC래미안e편한세상",
     "district": "북가좌동",
     "area_m2": 84.95,
@@ -2357,6 +2397,16 @@
     "price_10k": 74000,
     "deal_date": "2026-07-01",
     "build_year": 1988,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "홍제비콘드림힐",
+    "district": "홍제동",
+    "area_m2": 84.946,
+    "floor": 13,
+    "price_10k": 78500,
+    "deal_date": "2026-07-01",
+    "build_year": 2006,
     "deal_type": "중개거래"
   },
   {

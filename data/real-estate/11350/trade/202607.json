@@ -1,11 +1,41 @@
 [
   {
+    "name": "대창센시티",
+    "district": "상계동",
+    "area_m2": 84.4272,
+    "floor": 7,
+    "price_10k": 67000,
+    "deal_date": "2026-07-22",
+    "build_year": 2002,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "삼호3",
+    "district": "월계동",
+    "area_m2": 59.22,
+    "floor": 13,
+    "price_10k": 117000,
+    "deal_date": "2026-07-03",
+    "build_year": 1986,
+    "deal_type": "중개거래"
+  },
+  {
     "name": "극동늘푸른",
     "district": "상계동",
     "area_m2": 59.958,
     "floor": 7,
     "price_10k": 54500,
     "deal_date": "2026-07-03",
+    "build_year": 2000,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "현대성우아파트",
+    "district": "공릉동",
+    "area_m2": 59.98,
+    "floor": 1,
+    "price_10k": 52500,
+    "deal_date": "2026-07-22",
     "build_year": 2000,
     "deal_type": "중개거래"
   },
@@ -4430,6 +4460,16 @@
     "deal_type": "중개거래"
   },
   {
+    "name": "시영2단지(라이프)아파트",
+    "district": "공릉동",
+    "area_m2": 34.44,
+    "floor": 11,
+    "price_10k": 34500,
+    "deal_date": "2026-07-14",
+    "build_year": 1994,
+    "deal_type": "중개거래"
+  },
+  {
     "name": "상계2차중앙하이츠",
     "district": "상계동",
     "area_m2": 59.82,
@@ -5617,6 +5657,16 @@
     "price_10k": 87500,
     "deal_date": "2026-07-09",
     "build_year": 2016,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "시영2단지(라이프)아파트",
+    "district": "공릉동",
+    "area_m2": 34.44,
+    "floor": 4,
+    "price_10k": 32000,
+    "deal_date": "2026-07-09",
+    "build_year": 1994,
     "deal_type": "중개거래"
   },
   {

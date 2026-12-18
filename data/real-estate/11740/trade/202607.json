@@ -1,5 +1,15 @@
 [
   {
+    "name": "삼익파크맨션",
+    "district": "길동",
+    "area_m2": 72.89,
+    "floor": 5,
+    "price_10k": 142000,
+    "deal_date": "2026-07-10",
+    "build_year": 1982,
+    "deal_type": "중개거래"
+  },
+  {
     "name": "고덕센트럴IPARK",
     "district": "상일동",
     "area_m2": 102.85,
@@ -27,6 +37,16 @@
     "price_10k": 126500,
     "deal_date": "2026-07-27",
     "build_year": 2007,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "강동리버스트4단지",
+    "district": "강일동",
+    "area_m2": 59.99,
+    "floor": 16,
+    "price_10k": 114700,
+    "deal_date": "2026-07-24",
+    "build_year": 2020,
     "deal_type": "중개거래"
   },
   {
@@ -277,6 +297,16 @@
     "price_10k": 128000,
     "deal_date": "2026-07-31",
     "build_year": 1994,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "에스케이허브진",
+    "district": "성내동",
+    "area_m2": 33.71,
+    "floor": 6,
+    "price_10k": 32000,
+    "deal_date": "2026-07-29",
+    "build_year": 2004,
     "deal_type": "중개거래"
   },
   {
@@ -747,6 +777,16 @@
     "price_10k": 124600,
     "deal_date": "2026-07-16",
     "build_year": 1999,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "고덕풍경채어바니티",
+    "district": "고덕동",
+    "area_m2": 101.04,
+    "floor": 23,
+    "price_10k": 220000,
+    "deal_date": "2026-07-14",
+    "build_year": 2024,
     "deal_type": "중개거래"
   },
   {
@@ -1577,6 +1617,16 @@
     "price_10k": 89000,
     "deal_date": "2026-07-14",
     "build_year": 2004,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "올림픽파크포레온",
+    "district": "둔촌동",
+    "area_m2": 39.95,
+    "floor": 17,
+    "price_10k": 180000,
+    "deal_date": "2026-07-15",
+    "build_year": 2024,
     "deal_type": "중개거래"
   },
   {

@@ -1,5 +1,35 @@
 [
   {
+    "name": "브라운스톤쌍문",
+    "district": "쌍문동",
+    "area_m2": 84.97,
+    "floor": 6,
+    "price_10k": 70000,
+    "deal_date": "2026-08-07",
+    "build_year": 2006,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "동아그린",
+    "district": "창동",
+    "area_m2": 59.96,
+    "floor": 16,
+    "price_10k": 75000,
+    "deal_date": "2026-08-19",
+    "build_year": 1996,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "금호1",
+    "district": "쌍문동",
+    "area_m2": 56.73,
+    "floor": 3,
+    "price_10k": 42500,
+    "deal_date": "2026-08-31",
+    "build_year": 1990,
+    "deal_type": "중개거래"
+  },
+  {
     "name": "극동",
     "district": "도봉동",
     "area_m2": 84.83,
@@ -410,6 +440,16 @@
     "deal_type": "중개거래"
   },
   {
+    "name": "도봉파크빌2",
+    "district": "도봉동",
+    "area_m2": 84.354,
+    "floor": 5,
+    "price_10k": 61800,
+    "deal_date": "2026-08-30",
+    "build_year": 2002,
+    "deal_type": "중개거래"
+  },
+  {
     "name": "동아청솔",
     "district": "창동",
     "area_m2": 84.97,
@@ -457,16 +497,6 @@
     "price_10k": 49000,
     "deal_date": "2026-08-28",
     "build_year": 1997,
-    "deal_type": "중개거래"
-  },
-  {
-    "name": "창동역블루핀2동",
-    "district": "창동",
-    "area_m2": 65.83,
-    "floor": 4,
-    "price_10k": 58800,
-    "deal_date": "2026-08-28",
-    "build_year": 2020,
     "deal_type": "중개거래"
   },
   {

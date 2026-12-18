@@ -1,5 +1,25 @@
 [
   {
+    "name": "포레스트힐시티",
+    "district": "효제동",
+    "area_m2": 14.6825,
+    "floor": 8,
+    "price_10k": 14500,
+    "deal_date": "2026-08-28",
+    "build_year": 2017,
+    "deal_type": "직거래"
+  },
+  {
+    "name": "인왕산아이파크",
+    "district": "무악동",
+    "area_m2": 84.858,
+    "floor": 13,
+    "price_10k": 172500,
+    "deal_date": "2026-08-31",
+    "build_year": 2008,
+    "deal_type": "중개거래"
+  },
+  {
     "name": "신동아블루아광화문의꿈",
     "district": "필운동",
     "area_m2": 138.66,

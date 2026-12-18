@@ -1,5 +1,25 @@
 [
   {
+    "name": "대우",
+    "district": "금호동4가",
+    "area_m2": 59.97,
+    "floor": 9,
+    "price_10k": 172000,
+    "deal_date": "2026-07-10",
+    "build_year": 2001,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "행당한진타운",
+    "district": "행당동",
+    "area_m2": 84.71,
+    "floor": 11,
+    "price_10k": 192700,
+    "deal_date": "2026-07-07",
+    "build_year": 2000,
+    "deal_type": "중개거래"
+  },
+  {
     "name": "센트라스",
     "district": "하왕십리동",
     "area_m2": 84.77,

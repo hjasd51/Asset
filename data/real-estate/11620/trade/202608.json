@@ -1,5 +1,35 @@
 [
   {
+    "name": "관악드림(동아)",
+    "district": "봉천동",
+    "area_m2": 60,
+    "floor": 7,
+    "price_10k": 120000,
+    "deal_date": "2026-08-15",
+    "build_year": 2003,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "신동아",
+    "district": "신림동",
+    "area_m2": 84.3,
+    "floor": 8,
+    "price_10k": 50000,
+    "deal_date": "2026-08-30",
+    "build_year": 1994,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "복권",
+    "district": "봉천동",
+    "area_m2": 47.61,
+    "floor": 3,
+    "price_10k": 31000,
+    "deal_date": "2026-08-23",
+    "build_year": 1971,
+    "deal_type": "중개거래"
+  },
+  {
     "name": "신림현대",
     "district": "신림동",
     "area_m2": 119.49,
@@ -27,6 +57,16 @@
     "price_10k": 78000,
     "deal_date": "2026-08-26",
     "build_year": 2015,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "G밸리마인드",
+    "district": "신림동",
+    "area_m2": 14.96,
+    "floor": 11,
+    "price_10k": 19000,
+    "deal_date": "2026-08-29",
+    "build_year": 2021,
     "deal_type": "중개거래"
   },
   {
@@ -460,6 +500,16 @@
     "deal_type": "중개거래"
   },
   {
+    "name": "관악동부센트레빌",
+    "district": "봉천동",
+    "area_m2": 113.83,
+    "floor": 10,
+    "price_10k": 138000,
+    "deal_date": "2026-08-22",
+    "build_year": 2004,
+    "deal_type": "중개거래"
+  },
+  {
     "name": "LIG대학마을(건영아파트3차)",
     "district": "신림동",
     "area_m2": 84.82,
@@ -706,16 +756,6 @@
     "floor": 2,
     "price_10k": 73000,
     "deal_date": "2026-08-13",
-    "build_year": 2004,
-    "deal_type": "중개거래"
-  },
-  {
-    "name": "예성2차그린캐슬",
-    "district": "남현동",
-    "area_m2": 84.17,
-    "floor": 8,
-    "price_10k": 92500,
-    "deal_date": "2026-08-06",
     "build_year": 2004,
     "deal_type": "중개거래"
   },

@@ -1,5 +1,325 @@
 [
   {
+    "name": "중앙하이츠강동",
+    "district": "길동",
+    "area_m2": 46.6786,
+    "floor": 3,
+    "price_10k": 35154,
+    "deal_date": "2026-08-04",
+    "build_year": 2024,
+    "deal_type": "직거래"
+  },
+  {
+    "name": "중앙하이츠강동",
+    "district": "길동",
+    "area_m2": 44.0651,
+    "floor": 3,
+    "price_10k": 33393,
+    "deal_date": "2026-08-04",
+    "build_year": 2024,
+    "deal_type": "직거래"
+  },
+  {
+    "name": "중앙하이츠강동",
+    "district": "길동",
+    "area_m2": 41.8918,
+    "floor": 3,
+    "price_10k": 28686,
+    "deal_date": "2026-08-04",
+    "build_year": 2024,
+    "deal_type": "직거래"
+  },
+  {
+    "name": "중앙하이츠강동",
+    "district": "길동",
+    "area_m2": 44.2781,
+    "floor": 3,
+    "price_10k": 33554,
+    "deal_date": "2026-08-04",
+    "build_year": 2024,
+    "deal_type": "직거래"
+  },
+  {
+    "name": "중앙하이츠강동",
+    "district": "길동",
+    "area_m2": 49.8697,
+    "floor": 3,
+    "price_10k": 34148,
+    "deal_date": "2026-08-04",
+    "build_year": 2024,
+    "deal_type": "직거래"
+  },
+  {
+    "name": "중앙하이츠강동",
+    "district": "길동",
+    "area_m2": 49.8917,
+    "floor": 3,
+    "price_10k": 37578,
+    "deal_date": "2026-08-04",
+    "build_year": 2024,
+    "deal_type": "직거래"
+  },
+  {
+    "name": "중앙하이츠강동",
+    "district": "길동",
+    "area_m2": 46.6786,
+    "floor": 4,
+    "price_10k": 35224,
+    "deal_date": "2026-08-04",
+    "build_year": 2024,
+    "deal_type": "직거래"
+  },
+  {
+    "name": "중앙하이츠강동",
+    "district": "길동",
+    "area_m2": 44.0651,
+    "floor": 4,
+    "price_10k": 33454,
+    "deal_date": "2026-08-04",
+    "build_year": 2024,
+    "deal_type": "직거래"
+  },
+  {
+    "name": "중앙하이츠강동",
+    "district": "길동",
+    "area_m2": 44.2781,
+    "floor": 4,
+    "price_10k": 33615,
+    "deal_date": "2026-08-04",
+    "build_year": 2024,
+    "deal_type": "직거래"
+  },
+  {
+    "name": "중앙하이츠강동",
+    "district": "길동",
+    "area_m2": 49.8697,
+    "floor": 4,
+    "price_10k": 34218,
+    "deal_date": "2026-08-04",
+    "build_year": 2024,
+    "deal_type": "직거래"
+  },
+  {
+    "name": "중앙하이츠강동",
+    "district": "길동",
+    "area_m2": 49.8917,
+    "floor": 4,
+    "price_10k": 37648,
+    "deal_date": "2026-08-04",
+    "build_year": 2024,
+    "deal_type": "직거래"
+  },
+  {
+    "name": "중앙하이츠강동",
+    "district": "길동",
+    "area_m2": 46.6786,
+    "floor": 5,
+    "price_10k": 35365,
+    "deal_date": "2026-08-04",
+    "build_year": 2024,
+    "deal_type": "직거래"
+  },
+  {
+    "name": "중앙하이츠강동",
+    "district": "길동",
+    "area_m2": 49.8697,
+    "floor": 5,
+    "price_10k": 34369,
+    "deal_date": "2026-08-04",
+    "build_year": 2024,
+    "deal_type": "직거래"
+  },
+  {
+    "name": "중앙하이츠강동",
+    "district": "길동",
+    "area_m2": 49.8917,
+    "floor": 5,
+    "price_10k": 37889,
+    "deal_date": "2026-08-04",
+    "build_year": 2024,
+    "deal_type": "직거래"
+  },
+  {
+    "name": "중앙하이츠강동",
+    "district": "길동",
+    "area_m2": 46.6786,
+    "floor": 6,
+    "price_10k": 35516,
+    "deal_date": "2026-08-04",
+    "build_year": 2024,
+    "deal_type": "직거래"
+  },
+  {
+    "name": "중앙하이츠강동",
+    "district": "길동",
+    "area_m2": 46.6786,
+    "floor": 3,
+    "price_10k": 35154,
+    "deal_date": "2026-08-03",
+    "build_year": 2024,
+    "deal_type": "직거래"
+  },
+  {
+    "name": "중앙하이츠강동",
+    "district": "길동",
+    "area_m2": 44.0651,
+    "floor": 3,
+    "price_10k": 33393,
+    "deal_date": "2026-08-03",
+    "build_year": 2024,
+    "deal_type": "직거래"
+  },
+  {
+    "name": "중앙하이츠강동",
+    "district": "길동",
+    "area_m2": 41.8918,
+    "floor": 3,
+    "price_10k": 28686,
+    "deal_date": "2026-08-03",
+    "build_year": 2024,
+    "deal_type": "직거래"
+  },
+  {
+    "name": "중앙하이츠강동",
+    "district": "길동",
+    "area_m2": 44.2781,
+    "floor": 3,
+    "price_10k": 33554,
+    "deal_date": "2026-08-03",
+    "build_year": 2024,
+    "deal_type": "직거래"
+  },
+  {
+    "name": "중앙하이츠강동",
+    "district": "길동",
+    "area_m2": 49.8697,
+    "floor": 3,
+    "price_10k": 34148,
+    "deal_date": "2026-08-03",
+    "build_year": 2024,
+    "deal_type": "직거래"
+  },
+  {
+    "name": "중앙하이츠강동",
+    "district": "길동",
+    "area_m2": 49.8917,
+    "floor": 3,
+    "price_10k": 37578,
+    "deal_date": "2026-08-03",
+    "build_year": 2024,
+    "deal_type": "직거래"
+  },
+  {
+    "name": "중앙하이츠강동",
+    "district": "길동",
+    "area_m2": 46.6786,
+    "floor": 4,
+    "price_10k": 35224,
+    "deal_date": "2026-08-03",
+    "build_year": 2024,
+    "deal_type": "직거래"
+  },
+  {
+    "name": "중앙하이츠강동",
+    "district": "길동",
+    "area_m2": 44.0651,
+    "floor": 4,
+    "price_10k": 33454,
+    "deal_date": "2026-08-03",
+    "build_year": 2024,
+    "deal_type": "직거래"
+  },
+  {
+    "name": "중앙하이츠강동",
+    "district": "길동",
+    "area_m2": 44.2781,
+    "floor": 4,
+    "price_10k": 33615,
+    "deal_date": "2026-08-03",
+    "build_year": 2024,
+    "deal_type": "직거래"
+  },
+  {
+    "name": "중앙하이츠강동",
+    "district": "길동",
+    "area_m2": 49.8697,
+    "floor": 4,
+    "price_10k": 34218,
+    "deal_date": "2026-08-03",
+    "build_year": 2024,
+    "deal_type": "직거래"
+  },
+  {
+    "name": "중앙하이츠강동",
+    "district": "길동",
+    "area_m2": 49.8917,
+    "floor": 4,
+    "price_10k": 37648,
+    "deal_date": "2026-08-03",
+    "build_year": 2024,
+    "deal_type": "직거래"
+  },
+  {
+    "name": "중앙하이츠강동",
+    "district": "길동",
+    "area_m2": 46.6786,
+    "floor": 5,
+    "price_10k": 35365,
+    "deal_date": "2026-08-03",
+    "build_year": 2024,
+    "deal_type": "직거래"
+  },
+  {
+    "name": "중앙하이츠강동",
+    "district": "길동",
+    "area_m2": 49.8697,
+    "floor": 5,
+    "price_10k": 34369,
+    "deal_date": "2026-08-03",
+    "build_year": 2024,
+    "deal_type": "직거래"
+  },
+  {
+    "name": "중앙하이츠강동",
+    "district": "길동",
+    "area_m2": 49.8917,
+    "floor": 5,
+    "price_10k": 37889,
+    "deal_date": "2026-08-03",
+    "build_year": 2024,
+    "deal_type": "직거래"
+  },
+  {
+    "name": "중앙하이츠강동",
+    "district": "길동",
+    "area_m2": 46.6786,
+    "floor": 6,
+    "price_10k": 35516,
+    "deal_date": "2026-08-03",
+    "build_year": 2024,
+    "deal_type": "직거래"
+  },
+  {
+    "name": "선광",
+    "district": "성내동",
+    "area_m2": 59.96,
+    "floor": 10,
+    "price_10k": 81500,
+    "deal_date": "2026-08-15",
+    "build_year": 1997,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "다성이즈빌(주상복합)",
+    "district": "길동",
+    "area_m2": 36.62,
+    "floor": 7,
+    "price_10k": 33700,
+    "deal_date": "2026-08-31",
+    "build_year": 2015,
+    "deal_type": "중개거래"
+  },
+  {
     "name": "올림픽파크포레온",
     "district": "둔촌동",
     "area_m2": 84.99,
@@ -47,16 +367,6 @@
     "price_10k": 136000,
     "deal_date": "2026-08-24",
     "build_year": 1982,
-    "deal_type": "중개거래"
-  },
-  {
-    "name": "강동한신휴플러스",
-    "district": "길동",
-    "area_m2": 84.93,
-    "floor": 9,
-    "price_10k": 75000,
-    "deal_date": "2026-08-13",
-    "build_year": 2006,
     "deal_type": "중개거래"
   },
   {
@@ -134,7 +444,7 @@
     "district": "명일동",
     "area_m2": 83.93,
     "floor": 5,
-    "price_10k": 108850,
+    "price_10k": 108860,
     "deal_date": "2026-08-26",
     "build_year": 1985,
     "deal_type": "직거래"
@@ -250,6 +560,16 @@
     "deal_type": "중개거래"
   },
   {
+    "name": "신성둔촌미소지움2",
+    "district": "둔촌동",
+    "area_m2": 59.88,
+    "floor": 12,
+    "price_10k": 140000,
+    "deal_date": "2026-08-31",
+    "build_year": 2000,
+    "deal_type": "중개거래"
+  },
+  {
     "name": "금광포란재",
     "district": "성내동",
     "area_m2": 84.3,
@@ -267,6 +587,16 @@
     "price_10k": 24000,
     "deal_date": "2026-08-29",
     "build_year": 2019,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "길동우성",
+    "district": "길동",
+    "area_m2": 57.1,
+    "floor": 7,
+    "price_10k": 115000,
+    "deal_date": "2026-08-28",
+    "build_year": 1994,
     "deal_type": "중개거래"
   },
   {
@@ -297,6 +627,16 @@
     "price_10k": 300000,
     "deal_date": "2026-08-29",
     "build_year": 2024,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "고덕그라시움",
+    "district": "고덕동",
+    "area_m2": 59.052,
+    "floor": 14,
+    "price_10k": 207000,
+    "deal_date": "2026-08-29",
+    "build_year": 2019,
     "deal_type": "중개거래"
   },
   {
@@ -447,6 +787,16 @@
     "price_10k": 89000,
     "deal_date": "2026-08-14",
     "build_year": 2004,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "고덕풍경채어바니티",
+    "district": "고덕동",
+    "area_m2": 84.15,
+    "floor": 21,
+    "price_10k": 186000,
+    "deal_date": "2026-08-22",
+    "build_year": 2024,
     "deal_type": "중개거래"
   },
   {
@@ -764,20 +1114,10 @@
     "district": "천호동",
     "area_m2": 84.99,
     "floor": 15,
-    "price_10k": 195000,
+    "price_10k": 191000,
     "deal_date": "2026-08-10",
     "build_year": 2007,
     "deal_type": "중개거래"
-  },
-  {
-    "name": "에스엠해그린",
-    "district": "암사동",
-    "area_m2": 82.62,
-    "floor": 4,
-    "price_10k": 79500,
-    "deal_date": "2026-08-14",
-    "build_year": 2004,
-    "deal_type": "직거래"
   },
   {
     "name": "고덕주공9",
@@ -817,6 +1157,26 @@
     "price_10k": 172500,
     "deal_date": "2026-08-17",
     "build_year": 2023,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "강동밀레니얼중흥S-클래스",
+    "district": "천호동",
+    "area_m2": 47.4496,
+    "floor": 22,
+    "price_10k": 124000,
+    "deal_date": "2026-08-17",
+    "build_year": 2024,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "강동리버스트4단지",
+    "district": "강일동",
+    "area_m2": 59.99,
+    "floor": 4,
+    "price_10k": 116700,
+    "deal_date": "2026-08-17",
+    "build_year": 2020,
     "deal_type": "중개거래"
   },
   {
@@ -1087,6 +1447,16 @@
     "price_10k": 162000,
     "deal_date": "2026-08-10",
     "build_year": 2020,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "삼환",
+    "district": "명일동",
+    "area_m2": 84.92,
+    "floor": 8,
+    "price_10k": 187000,
+    "deal_date": "2026-08-10",
+    "build_year": 1992,
     "deal_type": "중개거래"
   },
   {

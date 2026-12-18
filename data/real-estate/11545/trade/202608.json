@@ -1,5 +1,25 @@
 [
   {
+    "name": "금천롯데캐슬골드파크1차",
+    "district": "독산동",
+    "area_m2": 72.5249,
+    "floor": 15,
+    "price_10k": 120000,
+    "deal_date": "2026-08-21",
+    "build_year": 2016,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "무지개",
+    "district": "시흥동",
+    "area_m2": 67.93,
+    "floor": 6,
+    "price_10k": 69000,
+    "deal_date": "2026-08-06",
+    "build_year": 1980,
+    "deal_type": "중개거래"
+  },
+  {
     "name": "독산현대",
     "district": "독산동",
     "area_m2": 83.73,

@@ -20,6 +20,16 @@
     "deal_type": "중개거래"
   },
   {
+    "name": "뉴후암",
+    "district": "후암동",
+    "area_m2": 44.3,
+    "floor": 1,
+    "price_10k": 56500,
+    "deal_date": "2026-07-30",
+    "build_year": 1973,
+    "deal_type": "중개거래"
+  },
+  {
     "name": "래미안첼리투스",
     "district": "이촌동",
     "area_m2": 124.02,

@@ -1,0 +1,242 @@
+[
+  {
+    "name": "DMC센트럴아이파크",
+    "district": "남가좌동",
+    "area_m2": 103.89,
+    "floor": 15,
+    "price_10k": 158000,
+    "deal_date": "2026-12-16",
+    "build_year": 2018,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "천연뜨란채",
+    "district": "천연동",
+    "area_m2": 56.08,
+    "floor": 9,
+    "price_10k": 121000,
+    "deal_date": "2026-12-15",
+    "build_year": 2006,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "홍제한양",
+    "district": "홍제동",
+    "area_m2": 60.06,
+    "floor": 6,
+    "price_10k": 102000,
+    "deal_date": "2026-12-15",
+    "build_year": 1993,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "진흥",
+    "district": "홍은동",
+    "area_m2": 78.02,
+    "floor": 2,
+    "price_10k": 76500,
+    "deal_date": "2026-12-11",
+    "build_year": 2002,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "우공팰리스",
+    "district": "연희동",
+    "area_m2": 68.83,
+    "floor": 2,
+    "price_10k": 56500,
+    "deal_date": "2026-12-05",
+    "build_year": 2006,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "청솔하이츠1동",
+    "district": "북가좌동",
+    "area_m2": 80.37,
+    "floor": 4,
+    "price_10k": 56200,
+    "deal_date": "2026-12-05",
+    "build_year": 2004,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "천연뜨란채",
+    "district": "천연동",
+    "area_m2": 55.82,
+    "floor": 18,
+    "price_10k": 119000,
+    "deal_date": "2026-12-09",
+    "build_year": 2006,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "홍제한양",
+    "district": "홍제동",
+    "area_m2": 84.77,
+    "floor": 13,
+    "price_10k": 118000,
+    "deal_date": "2026-12-09",
+    "build_year": 1993,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "풍림2",
+    "district": "홍은동",
+    "area_m2": 58.5,
+    "floor": 1,
+    "price_10k": 69000,
+    "deal_date": "2026-12-08",
+    "build_year": 1990,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "신원지벤스타7",
+    "district": "홍은동",
+    "area_m2": 138.11,
+    "floor": 6,
+    "price_10k": 86000,
+    "deal_date": "2026-12-04",
+    "build_year": 2005,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "돈의문센트레빌",
+    "district": "냉천동",
+    "area_m2": 84.99,
+    "floor": 1,
+    "price_10k": 175000,
+    "deal_date": "2026-12-08",
+    "build_year": 2011,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "천연뜨란채",
+    "district": "천연동",
+    "area_m2": 57.78,
+    "floor": 5,
+    "price_10k": 119000,
+    "deal_date": "2026-12-07",
+    "build_year": 2006,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "천연뜨란채",
+    "district": "천연동",
+    "area_m2": 84.74,
+    "floor": 11,
+    "price_10k": 137000,
+    "deal_date": "2026-12-07",
+    "build_year": 2006,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "DMC센트레빌",
+    "district": "남가좌동",
+    "area_m2": 84.87,
+    "floor": 10,
+    "price_10k": 129500,
+    "deal_date": "2026-12-04",
+    "build_year": 2009,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "DMC래미안e편한세상",
+    "district": "북가좌동",
+    "area_m2": 84.93,
+    "floor": 23,
+    "price_10k": 165000,
+    "deal_date": "2026-12-06",
+    "build_year": 2012,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "천연뜨란채",
+    "district": "천연동",
+    "area_m2": 57.78,
+    "floor": 12,
+    "price_10k": 123000,
+    "deal_date": "2026-12-05",
+    "build_year": 2006,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "독립문극동(200-0)",
+    "district": "현저동",
+    "area_m2": 84.87,
+    "floor": 1,
+    "price_10k": 126500,
+    "deal_date": "2026-12-05",
+    "build_year": 1998,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "연희자이엘라",
+    "district": "연희동",
+    "area_m2": 13.642,
+    "floor": 12,
+    "price_10k": 15600,
+    "deal_date": "2026-12-05",
+    "build_year": 2014,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "연화",
+    "district": "연희동",
+    "area_m2": 78.88,
+    "floor": 1,
+    "price_10k": 57000,
+    "deal_date": "2026-12-05",
+    "build_year": 1975,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "성원",
+    "district": "연희동",
+    "area_m2": 59.61,
+    "floor": 13,
+    "price_10k": 79500,
+    "deal_date": "2026-12-03",
+    "build_year": 2001,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "유원하나",
+    "district": "홍제동",
+    "area_m2": 82.35,
+    "floor": 10,
+    "price_10k": 71000,
+    "deal_date": "2026-12-03",
+    "build_year": 1996,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "홍은동풍림아이원",
+    "district": "홍은동",
+    "area_m2": 84.918,
+    "floor": 9,
+    "price_10k": 80000,
+    "deal_date": "2026-12-03",
+    "build_year": 2002,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "DMC아이파크",
+    "district": "북가좌동",
+    "area_m2": 84.95,
+    "floor": 3,
+    "price_10k": 134000,
+    "deal_date": "2026-12-02",
+    "build_year": 2009,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "홍제원현대(459-0)",
+    "district": "홍제동",
+    "area_m2": 84.9,
+    "floor": 17,
+    "price_10k": 125400,
+    "deal_date": "2026-12-01",
+    "build_year": 2000,
+    "deal_type": "중개거래"
+  }
+]

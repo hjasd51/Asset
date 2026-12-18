@@ -1,5 +1,25 @@
 [
   {
+    "name": "강남신동아파밀리에1단지",
+    "district": "세곡동",
+    "area_m2": 59.97,
+    "floor": 12,
+    "price_10k": 158000,
+    "deal_date": "2026-07-25",
+    "build_year": 2011,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "현대힐스테이트2단지",
+    "district": "삼성동",
+    "area_m2": 84.679,
+    "floor": 8,
+    "price_10k": 343000,
+    "deal_date": "2026-07-01",
+    "build_year": 2008,
+    "deal_type": "중개거래"
+  },
+  {
     "name": "신현대9차",
     "district": "압구정동",
     "area_m2": 109.24,
@@ -38,6 +58,16 @@
     "deal_date": "2026-07-31",
     "build_year": 2004,
     "deal_type": "직거래"
+  },
+  {
+    "name": "디에이치퍼스티어아이파크",
+    "district": "개포동",
+    "area_m2": 59.97,
+    "floor": 12,
+    "price_10k": 280000,
+    "deal_date": "2026-07-30",
+    "build_year": 2023,
+    "deal_type": "중개거래"
   },
   {
     "name": "한신(개포)",
@@ -158,6 +188,16 @@
     "deal_date": "2026-07-31",
     "build_year": 1992,
     "deal_type": "직거래"
+  },
+  {
+    "name": "대우디오빌",
+    "district": "도곡동",
+    "area_m2": 23.34,
+    "floor": 14,
+    "price_10k": 24000,
+    "deal_date": "2026-07-27",
+    "build_year": 2004,
+    "deal_type": "중개거래"
   },
   {
     "name": "신현대12차",
@@ -450,6 +490,16 @@
     "deal_type": "중개거래"
   },
   {
+    "name": "대치우성아파트1동,2동,3동,5동,6동,7동",
+    "district": "대치동",
+    "area_m2": 84.69,
+    "floor": 1,
+    "price_10k": 348000,
+    "deal_date": "2026-07-28",
+    "build_year": 1984,
+    "deal_type": "중개거래"
+  },
+  {
     "name": "한양2",
     "district": "압구정동",
     "area_m2": 175.92,
@@ -607,6 +657,16 @@
     "price_10k": 43000,
     "deal_date": "2026-07-15",
     "build_year": 2018,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "현대7차(73~77,82,85동)",
+    "district": "압구정동",
+    "area_m2": 245.2,
+    "floor": 12,
+    "price_10k": 1850000,
+    "deal_date": "2026-07-04",
+    "build_year": 1979,
     "deal_type": "중개거래"
   },
   {
@@ -1227,6 +1287,16 @@
     "price_10k": 1050000,
     "deal_date": "2026-07-13",
     "build_year": 1983,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "현대7차(73~77,82,85동)",
+    "district": "압구정동",
+    "area_m2": 144.2,
+    "floor": 10,
+    "price_10k": 749000,
+    "deal_date": "2026-07-06",
+    "build_year": 1979,
     "deal_type": "중개거래"
   },
   {

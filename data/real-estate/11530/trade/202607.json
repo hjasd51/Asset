@@ -1,5 +1,35 @@
 [
   {
+    "name": "영풍마드레빌",
+    "district": "오류동",
+    "area_m2": 84.741,
+    "floor": 9,
+    "price_10k": 82000,
+    "deal_date": "2026-07-25",
+    "build_year": 2002,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "한신휴플러스(1280-0)",
+    "district": "구로동",
+    "area_m2": 50.17,
+    "floor": 16,
+    "price_10k": 75500,
+    "deal_date": "2026-07-03",
+    "build_year": 2007,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "삼환",
+    "district": "개봉동",
+    "area_m2": 114.48,
+    "floor": 1,
+    "price_10k": 77500,
+    "deal_date": "2026-07-16",
+    "build_year": 1995,
+    "deal_type": "중개거래"
+  },
+  {
     "name": "대림e-편한세상4",
     "district": "신도림동",
     "area_m2": 117.74,

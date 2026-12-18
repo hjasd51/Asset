@@ -1,0 +1,42 @@
+[
+  {
+    "name": "세운푸르지오헤리시티",
+    "district": "인현동2가",
+    "area_m2": 29.4564,
+    "floor": 11,
+    "price_10k": 38000,
+    "deal_date": "2026-12-06",
+    "build_year": 2023,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "남산타운",
+    "district": "신당동",
+    "area_m2": 84.88,
+    "floor": 12,
+    "price_10k": 175000,
+    "deal_date": "2026-12-12",
+    "build_year": 2002,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "한양I-Class",
+    "district": "황학동",
+    "area_m2": 16.37,
+    "floor": 14,
+    "price_10k": 13500,
+    "deal_date": "2026-12-11",
+    "build_year": 2013,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "삼성",
+    "district": "신당동",
+    "area_m2": 59.98,
+    "floor": 16,
+    "price_10k": 154000,
+    "deal_date": "2026-12-01",
+    "build_year": 1999,
+    "deal_type": "중개거래"
+  }
+]

@@ -1,5 +1,25 @@
 [
   {
+    "name": "워커힐푸르지오",
+    "district": "광장동",
+    "area_m2": 65.63,
+    "floor": 6,
+    "price_10k": 130000,
+    "deal_date": "2026-07-31",
+    "build_year": 1987,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "신성그랜드타워",
+    "district": "중곡동",
+    "area_m2": 133.71,
+    "floor": 8,
+    "price_10k": 100000,
+    "deal_date": "2026-07-01",
+    "build_year": 1996,
+    "deal_type": "중개거래"
+  },
+  {
     "name": "대영(1동)",
     "district": "구의동",
     "area_m2": 82.51,
@@ -647,6 +667,16 @@
     "price_10k": 176500,
     "deal_date": "2026-07-08",
     "build_year": 1989,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "한양",
+    "district": "자양동",
+    "area_m2": 124.93,
+    "floor": 1,
+    "price_10k": 280000,
+    "deal_date": "2026-07-07",
+    "build_year": 1983,
     "deal_type": "중개거래"
   },
   {

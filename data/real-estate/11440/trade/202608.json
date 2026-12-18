@@ -1,5 +1,45 @@
 [
   {
+    "name": "상암월드컵파크7단지",
+    "district": "상암동",
+    "area_m2": 84.45,
+    "floor": 2,
+    "price_10k": 139000,
+    "deal_date": "2026-08-29",
+    "build_year": 2005,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "미원2",
+    "district": "망원동",
+    "area_m2": 79.74,
+    "floor": 6,
+    "price_10k": 82000,
+    "deal_date": "2026-08-18",
+    "build_year": 1997,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "신공덕1차삼성래미안1아파트",
+    "district": "신공덕동",
+    "area_m2": 84.9,
+    "floor": 3,
+    "price_10k": 194000,
+    "deal_date": "2026-08-28",
+    "build_year": 2000,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "마포웨스트리버태영데시앙",
+    "district": "창전동",
+    "area_m2": 59.989,
+    "floor": 5,
+    "price_10k": 179500,
+    "deal_date": "2026-08-27",
+    "build_year": 2019,
+    "deal_type": "중개거래"
+  },
+  {
     "name": "한화오벨리스크",
     "district": "도화동",
     "area_m2": 39.91,
@@ -120,6 +160,16 @@
     "deal_type": "중개거래"
   },
   {
+    "name": "상록",
+    "district": "염리동",
+    "area_m2": 57.88,
+    "floor": 6,
+    "price_10k": 125000,
+    "deal_date": "2026-08-27",
+    "build_year": 1997,
+    "deal_type": "중개거래"
+  },
+  {
     "name": "우성",
     "district": "도화동",
     "area_m2": 79.97,
@@ -177,6 +227,16 @@
     "price_10k": 148000,
     "deal_date": "2026-08-28",
     "build_year": 1988,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "서교푸르지오",
+    "district": "서교동",
+    "area_m2": 92.448,
+    "floor": 14,
+    "price_10k": 123000,
+    "deal_date": "2026-08-06",
+    "build_year": 2004,
     "deal_type": "중개거래"
   },
   {
@@ -250,6 +310,16 @@
     "deal_type": "중개거래"
   },
   {
+    "name": "한화오벨리스크",
+    "district": "도화동",
+    "area_m2": 75.7,
+    "floor": 25,
+    "price_10k": 129000,
+    "deal_date": "2026-08-29",
+    "build_year": 2004,
+    "deal_type": "중개거래"
+  },
+  {
     "name": "상암월드컵파크7단지",
     "district": "상암동",
     "area_m2": 84.74,
@@ -307,6 +377,16 @@
     "price_10k": 261000,
     "deal_date": "2026-08-07",
     "build_year": 2014,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "염리삼성래미안",
+    "district": "염리동",
+    "area_m2": 84.96,
+    "floor": 5,
+    "price_10k": 191000,
+    "deal_date": "2026-08-27",
+    "build_year": 2001,
     "deal_type": "중개거래"
   },
   {
@@ -412,6 +492,26 @@
   {
     "name": "힐스테이트마포더퍼스트",
     "district": "신수동",
+    "area_m2": 84.07,
+    "floor": 9,
+    "price_10k": 188800,
+    "deal_date": "2026-08-21",
+    "build_year": 2026,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "신촌태영데시앙",
+    "district": "창전동",
+    "area_m2": 84.97,
+    "floor": 17,
+    "price_10k": 161000,
+    "deal_date": "2026-08-25",
+    "build_year": 2003,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "힐스테이트마포더퍼스트",
+    "district": "신수동",
     "area_m2": 84.98,
     "floor": 16,
     "price_10k": 162000,
@@ -428,6 +528,16 @@
     "deal_date": "2026-08-21",
     "build_year": 2009,
     "deal_type": "직거래"
+  },
+  {
+    "name": "힐스테이트마포더퍼스트",
+    "district": "신수동",
+    "area_m2": 84.03,
+    "floor": 11,
+    "price_10k": 170000,
+    "deal_date": "2026-08-15",
+    "build_year": 2026,
+    "deal_type": "중개거래"
   },
   {
     "name": "미원2",

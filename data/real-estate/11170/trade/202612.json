@@ -1,0 +1,42 @@
+[
+  {
+    "name": "철우",
+    "district": "한강로3가",
+    "area_m2": 68.76,
+    "floor": 4,
+    "price_10k": 140000,
+    "deal_date": "2026-12-05",
+    "build_year": 1978,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "이촌코오롱(A)",
+    "district": "이촌동",
+    "area_m2": 59.82,
+    "floor": 12,
+    "price_10k": 236000,
+    "deal_date": "2026-12-05",
+    "build_year": 1999,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "삼성래미안",
+    "district": "도원동",
+    "area_m2": 59.94,
+    "floor": 11,
+    "price_10k": 167000,
+    "deal_date": "2026-12-04",
+    "build_year": 2001,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "용산파크타워(24-0)",
+    "district": "용산동5가",
+    "area_m2": 149.92,
+    "floor": 25,
+    "price_10k": 395000,
+    "deal_date": "2026-12-02",
+    "build_year": 2009,
+    "deal_type": "중개거래"
+  }
+]

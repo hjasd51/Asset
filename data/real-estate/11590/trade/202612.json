@@ -1,0 +1,102 @@
+[
+  {
+    "name": "두산위브트레지움2차",
+    "district": "상도동",
+    "area_m2": 84.864,
+    "floor": 14,
+    "price_10k": 201000,
+    "deal_date": "2026-12-08",
+    "build_year": 2016,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "삼성",
+    "district": "사당동",
+    "area_m2": 59.91,
+    "floor": 6,
+    "price_10k": 109000,
+    "deal_date": "2026-12-12",
+    "build_year": 1999,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "해가든",
+    "district": "흑석동",
+    "area_m2": 114.22,
+    "floor": 16,
+    "price_10k": 175000,
+    "deal_date": "2026-12-07",
+    "build_year": 2010,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "이수푸르지오더프레티움",
+    "district": "사당동",
+    "area_m2": 84.9885,
+    "floor": 9,
+    "price_10k": 226000,
+    "deal_date": "2026-12-01",
+    "build_year": 2021,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "e편한세상상도노빌리티",
+    "district": "상도동",
+    "area_m2": 84.9704,
+    "floor": 16,
+    "price_10k": 220000,
+    "deal_date": "2026-12-06",
+    "build_year": 2018,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "주공2",
+    "district": "대방동",
+    "area_m2": 59.97,
+    "floor": 14,
+    "price_10k": 140500,
+    "deal_date": "2026-12-07",
+    "build_year": 1995,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "우성1차",
+    "district": "신대방동",
+    "area_m2": 127.02,
+    "floor": 15,
+    "price_10k": 165000,
+    "deal_date": "2026-12-05",
+    "build_year": 1988,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "신동아리버파크",
+    "district": "노량진동",
+    "area_m2": 84.88,
+    "floor": 2,
+    "price_10k": 160000,
+    "deal_date": "2026-12-05",
+    "build_year": 2001,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "우성1차",
+    "district": "신대방동",
+    "area_m2": 157.07,
+    "floor": 18,
+    "price_10k": 186500,
+    "deal_date": "2026-12-04",
+    "build_year": 1988,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "보라매자이더포레스트",
+    "district": "신대방동",
+    "area_m2": 59.8807,
+    "floor": 38,
+    "price_10k": 167500,
+    "deal_date": "2026-12-03",
+    "build_year": 2021,
+    "deal_type": "중개거래"
+  }
+]

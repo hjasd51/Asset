@@ -1,5 +1,95 @@
 [
   {
+    "name": "등촌센트럴르씨엘",
+    "district": "등촌동",
+    "area_m2": 59.3,
+    "floor": 2,
+    "price_10k": 69700,
+    "deal_date": "2026-08-27",
+    "build_year": 2026,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "벽산늘푸른",
+    "district": "염창동",
+    "area_m2": 59.97,
+    "floor": 12,
+    "price_10k": 86500,
+    "deal_date": "2026-08-10",
+    "build_year": 1998,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "마곡수명산파크2단지",
+    "district": "내발산동",
+    "area_m2": 84.68,
+    "floor": 13,
+    "price_10k": 151700,
+    "deal_date": "2026-08-03",
+    "build_year": 2007,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "DH팰리스",
+    "district": "염창동",
+    "area_m2": 53.03,
+    "floor": 5,
+    "price_10k": 67900,
+    "deal_date": "2026-08-20",
+    "build_year": 2022,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "에스타워",
+    "district": "화곡동",
+    "area_m2": 27.32,
+    "floor": 8,
+    "price_10k": 21500,
+    "deal_date": "2026-08-29",
+    "build_year": 2017,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "우장산아이파크,이편한세상",
+    "district": "화곡동",
+    "area_m2": 84.97,
+    "floor": 15,
+    "price_10k": 154000,
+    "deal_date": "2026-08-20",
+    "build_year": 2008,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "한사랑2삼성",
+    "district": "등촌동",
+    "area_m2": 84.96,
+    "floor": 12,
+    "price_10k": 117300,
+    "deal_date": "2026-08-08",
+    "build_year": 1999,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "관음삼성",
+    "district": "염창동",
+    "area_m2": 59.96,
+    "floor": 6,
+    "price_10k": 110000,
+    "deal_date": "2026-08-28",
+    "build_year": 1997,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "메종드로제",
+    "district": "화곡동",
+    "area_m2": 33.4,
+    "floor": 9,
+    "price_10k": 19295,
+    "deal_date": "2026-08-31",
+    "build_year": 2019,
+    "deal_type": "직거래"
+  },
+  {
     "name": "현대1",
     "district": "염창동",
     "area_m2": 84.34,
@@ -88,6 +178,16 @@
     "deal_date": "2026-08-30",
     "build_year": 2024,
     "deal_type": "직거래"
+  },
+  {
+    "name": "등촌동아이파크",
+    "district": "등촌동",
+    "area_m2": 165.8299,
+    "floor": 18,
+    "price_10k": 141000,
+    "deal_date": "2026-08-07",
+    "build_year": 2004,
+    "deal_type": "중개거래"
   },
   {
     "name": "강변한솔솔파크",
@@ -240,6 +340,16 @@
     "deal_type": "중개거래"
   },
   {
+    "name": "마곡우림필유아파트",
+    "district": "마곡동",
+    "area_m2": 84.528,
+    "floor": 10,
+    "price_10k": 111500,
+    "deal_date": "2026-08-31",
+    "build_year": 2003,
+    "deal_type": "중개거래"
+  },
+  {
     "name": "더트루엘마곡HQ",
     "district": "공항동",
     "area_m2": 48.3293,
@@ -278,6 +388,16 @@
     "deal_date": "2026-08-29",
     "build_year": 2024,
     "deal_type": "직거래"
+  },
+  {
+    "name": "가양2단지(성지)",
+    "district": "가양동",
+    "area_m2": 34.44,
+    "floor": 12,
+    "price_10k": 78500,
+    "deal_date": "2026-08-28",
+    "build_year": 1992,
+    "deal_type": "중개거래"
   },
   {
     "name": "주공10",
@@ -380,6 +500,16 @@
     "deal_type": "중개거래"
   },
   {
+    "name": "관음삼성",
+    "district": "염창동",
+    "area_m2": 59.96,
+    "floor": 6,
+    "price_10k": 110000,
+    "deal_date": "2026-08-28",
+    "build_year": 1997,
+    "deal_type": "중개거래"
+  },
+  {
     "name": "프라임하우스(916-9)",
     "district": "화곡동",
     "area_m2": 34.32,
@@ -387,6 +517,16 @@
     "price_10k": 22200,
     "deal_date": "2026-08-28",
     "build_year": 2013,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "대동황토방",
+    "district": "등촌동",
+    "area_m2": 84.95,
+    "floor": 4,
+    "price_10k": 108000,
+    "deal_date": "2026-08-28",
+    "build_year": 2000,
     "deal_type": "중개거래"
   },
   {
@@ -617,16 +757,6 @@
     "price_10k": 100000,
     "deal_date": "2026-08-22",
     "build_year": 2004,
-    "deal_type": "중개거래"
-  },
-  {
-    "name": "방화메이빌",
-    "district": "방화동",
-    "area_m2": 44.8323,
-    "floor": 10,
-    "price_10k": 50000,
-    "deal_date": "2026-08-25",
-    "build_year": 2017,
     "deal_type": "중개거래"
   },
   {

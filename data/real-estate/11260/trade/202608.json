@@ -3,10 +3,30 @@
     "name": "신성",
     "district": "면목동",
     "area_m2": 59.91,
+    "floor": 12,
+    "price_10k": 60000,
+    "deal_date": "2026-08-25",
+    "build_year": 1998,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "신성",
+    "district": "면목동",
+    "area_m2": 59.91,
     "floor": 11,
     "price_10k": 60000,
     "deal_date": "2026-08-24",
     "build_year": 1998,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "현대아이파크",
+    "district": "묵동",
+    "area_m2": 84.9765,
+    "floor": 14,
+    "price_10k": 109500,
+    "deal_date": "2026-08-17",
+    "build_year": 2002,
     "deal_type": "중개거래"
   },
   {
@@ -20,6 +40,16 @@
     "deal_type": "중개거래"
   },
   {
+    "name": "현대아이파크",
+    "district": "묵동",
+    "area_m2": 84.9416,
+    "floor": 19,
+    "price_10k": 97000,
+    "deal_date": "2026-08-22",
+    "build_year": 2002,
+    "deal_type": "중개거래"
+  },
+  {
     "name": "상봉베스트원",
     "district": "상봉동",
     "area_m2": 13.265,
@@ -27,16 +57,6 @@
     "price_10k": 13500,
     "deal_date": "2026-08-25",
     "build_year": 2019,
-    "deal_type": "중개거래"
-  },
-  {
-    "name": "태솔",
-    "district": "중화동",
-    "area_m2": 73.99,
-    "floor": 5,
-    "price_10k": 53000,
-    "deal_date": "2026-08-31",
-    "build_year": 2006,
     "deal_type": "중개거래"
   },
   {
@@ -137,6 +157,16 @@
     "price_10k": 80500,
     "deal_date": "2026-08-29",
     "build_year": 2007,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "한신아파트상가동유치원동(103~109)",
+    "district": "중화동",
+    "area_m2": 50.37,
+    "floor": 3,
+    "price_10k": 83000,
+    "deal_date": "2026-08-29",
+    "build_year": 1997,
     "deal_type": "중개거래"
   },
   {
@@ -680,6 +710,16 @@
     "deal_type": "중개거래"
   },
   {
+    "name": "한양수자인사가정파크",
+    "district": "면목동",
+    "area_m2": 84.6068,
+    "floor": 14,
+    "price_10k": 138500,
+    "deal_date": "2026-08-25",
+    "build_year": 2019,
+    "deal_type": "중개거래"
+  },
+  {
     "name": "신안3",
     "district": "묵동",
     "area_m2": 59.86,
@@ -717,6 +757,16 @@
     "price_10k": 69000,
     "deal_date": "2026-08-28",
     "build_year": 2007,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "한신아파트상가동유치원동(103~109)",
+    "district": "중화동",
+    "area_m2": 84.03,
+    "floor": 22,
+    "price_10k": 109500,
+    "deal_date": "2026-08-28",
+    "build_year": 1997,
     "deal_type": "중개거래"
   },
   {
@@ -960,6 +1010,16 @@
     "deal_type": "직거래"
   },
   {
+    "name": "경남아너스빌",
+    "district": "면목동",
+    "area_m2": 59.981,
+    "floor": 10,
+    "price_10k": 76000,
+    "deal_date": "2026-08-14",
+    "build_year": 2006,
+    "deal_type": "중개거래"
+  },
+  {
     "name": "동성1",
     "district": "신내동",
     "area_m2": 84.98,
@@ -987,6 +1047,16 @@
     "price_10k": 87000,
     "deal_date": "2026-08-22",
     "build_year": 2014,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "삼익아파트.상가동",
+    "district": "중화동",
+    "area_m2": 59.34,
+    "floor": 3,
+    "price_10k": 57000,
+    "deal_date": "2026-08-21",
+    "build_year": 1995,
     "deal_type": "중개거래"
   },
   {

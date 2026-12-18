@@ -1,0 +1,402 @@
+[
+  {
+    "name": "하이파크아파트",
+    "district": "삼전동",
+    "area_m2": 51.2,
+    "floor": 6,
+    "price_10k": 94000,
+    "deal_date": "2026-12-03",
+    "build_year": 2016,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "문정래미안",
+    "district": "문정동",
+    "area_m2": 150.58,
+    "floor": 12,
+    "price_10k": 174000,
+    "deal_date": "2026-12-14",
+    "build_year": 2004,
+    "deal_type": "직거래"
+  },
+  {
+    "name": "파크리오",
+    "district": "신천동",
+    "area_m2": 84.79,
+    "floor": 19,
+    "price_10k": 275000,
+    "deal_date": "2026-12-14",
+    "build_year": 2008,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "현대",
+    "district": "잠실동",
+    "area_m2": 71.82,
+    "floor": 5,
+    "price_10k": 207000,
+    "deal_date": "2026-12-11",
+    "build_year": 1990,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "잠실엘스",
+    "district": "잠실동",
+    "area_m2": 119.93,
+    "floor": 6,
+    "price_10k": 409000,
+    "deal_date": "2026-12-08",
+    "build_year": 2008,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "올림픽선수기자촌2단지",
+    "district": "방이동",
+    "area_m2": 126.18,
+    "floor": 7,
+    "price_10k": 345000,
+    "deal_date": "2026-12-12",
+    "build_year": 1988,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "래미안송파파인탑",
+    "district": "송파동",
+    "area_m2": 64.99,
+    "floor": 6,
+    "price_10k": 220000,
+    "deal_date": "2026-12-11",
+    "build_year": 2012,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "송파레이크힐",
+    "district": "거여동",
+    "area_m2": 74.9,
+    "floor": 1,
+    "price_10k": 152000,
+    "deal_date": "2026-12-11",
+    "build_year": 2021,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "파크리오",
+    "district": "신천동",
+    "area_m2": 121.63,
+    "floor": 15,
+    "price_10k": 358000,
+    "deal_date": "2026-12-11",
+    "build_year": 2008,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "송파파인타운3단지",
+    "district": "장지동",
+    "area_m2": 84.98,
+    "floor": 5,
+    "price_10k": 180000,
+    "deal_date": "2026-12-05",
+    "build_year": 2008,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "에이메스더리버송파",
+    "district": "삼전동",
+    "area_m2": 47.77,
+    "floor": 2,
+    "price_10k": 80500,
+    "deal_date": "2026-12-07",
+    "build_year": 2018,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "현대1",
+    "district": "풍납동",
+    "area_m2": 83.02,
+    "floor": 16,
+    "price_10k": 189500,
+    "deal_date": "2026-12-09",
+    "build_year": 1995,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "리센츠",
+    "district": "잠실동",
+    "area_m2": 27.68,
+    "floor": 8,
+    "price_10k": 150000,
+    "deal_date": "2026-12-03",
+    "build_year": 2008,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "현대리버빌2지구",
+    "district": "풍납동",
+    "area_m2": 59.4,
+    "floor": 10,
+    "price_10k": 138000,
+    "deal_date": "2026-12-05",
+    "build_year": 1999,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "송파삼성래미안아파트",
+    "district": "송파동",
+    "area_m2": 126.4,
+    "floor": 3,
+    "price_10k": 232500,
+    "deal_date": "2026-12-11",
+    "build_year": 2001,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "위례아이파크",
+    "district": "장지동",
+    "area_m2": 87.8354,
+    "floor": 18,
+    "price_10k": 225000,
+    "deal_date": "2026-12-10",
+    "build_year": 2015,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "대림",
+    "district": "가락동",
+    "area_m2": 68.78,
+    "floor": 3,
+    "price_10k": 154000,
+    "deal_date": "2026-12-10",
+    "build_year": 1988,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "잠실엘스",
+    "district": "잠실동",
+    "area_m2": 84.8,
+    "floor": 5,
+    "price_10k": 334000,
+    "deal_date": "2026-12-05",
+    "build_year": 2008,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "거여5단지",
+    "district": "거여동",
+    "area_m2": 59.74,
+    "floor": 12,
+    "price_10k": 134000,
+    "deal_date": "2026-12-09",
+    "build_year": 1997,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "주공아파트 5단지",
+    "district": "잠실동",
+    "area_m2": 82.61,
+    "floor": 12,
+    "price_10k": 409500,
+    "deal_date": "2026-12-01",
+    "build_year": 1978,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "송파파밀리에더퍼스트",
+    "district": "송파동",
+    "area_m2": 84.8357,
+    "floor": 6,
+    "price_10k": 187000,
+    "deal_date": "2026-12-05",
+    "build_year": 2023,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "헬리오시티",
+    "district": "가락동",
+    "area_m2": 59.96,
+    "floor": 3,
+    "price_10k": 245000,
+    "deal_date": "2026-12-08",
+    "build_year": 2018,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "헬리오시티",
+    "district": "가락동",
+    "area_m2": 110.66,
+    "floor": 5,
+    "price_10k": 328000,
+    "deal_date": "2026-12-08",
+    "build_year": 2018,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "헬리오시티",
+    "district": "가락동",
+    "area_m2": 39.1,
+    "floor": 6,
+    "price_10k": 179500,
+    "deal_date": "2026-12-03",
+    "build_year": 2018,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "갤러리아팰리스",
+    "district": "잠실동",
+    "area_m2": 151.999,
+    "floor": 11,
+    "price_10k": 300000,
+    "deal_date": "2026-12-04",
+    "build_year": 2005,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "헬리오시티",
+    "district": "가락동",
+    "area_m2": 59.96,
+    "floor": 3,
+    "price_10k": 248000,
+    "deal_date": "2026-12-07",
+    "build_year": 2018,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "잠실라펜앤",
+    "district": "방이동",
+    "area_m2": 29.96,
+    "floor": 2,
+    "price_10k": 53800,
+    "deal_date": "2026-12-05",
+    "build_year": 2024,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "송파더센트레",
+    "district": "장지동",
+    "area_m2": 51.77,
+    "floor": 4,
+    "price_10k": 149000,
+    "deal_date": "2026-12-05",
+    "build_year": 2013,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "거여4단지",
+    "district": "거여동",
+    "area_m2": 39.6,
+    "floor": 6,
+    "price_10k": 103000,
+    "deal_date": "2026-12-05",
+    "build_year": 1997,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "삼성",
+    "district": "오금동",
+    "area_m2": 84.87,
+    "floor": 5,
+    "price_10k": 145000,
+    "deal_date": "2026-12-05",
+    "build_year": 1989,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "위례중앙푸르지오2단지",
+    "district": "장지동",
+    "area_m2": 84.7362,
+    "floor": 18,
+    "price_10k": 209000,
+    "deal_date": "2026-12-05",
+    "build_year": 2016,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "문정시영",
+    "district": "문정동",
+    "area_m2": 25.65,
+    "floor": 13,
+    "price_10k": 80000,
+    "deal_date": "2026-12-05",
+    "build_year": 1989,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "더원센트럴",
+    "district": "방이동",
+    "area_m2": 17.58,
+    "floor": 12,
+    "price_10k": 25000,
+    "deal_date": "2026-12-05",
+    "build_year": 2020,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "삼환",
+    "district": "가락동",
+    "area_m2": 121.04,
+    "floor": 10,
+    "price_10k": 240000,
+    "deal_date": "2026-12-04",
+    "build_year": 1984,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "올림픽훼밀리타운",
+    "district": "문정동",
+    "area_m2": 136.325,
+    "floor": 8,
+    "price_10k": 271000,
+    "deal_date": "2026-12-03",
+    "build_year": 1988,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "원진아뜨리에",
+    "district": "방이동",
+    "area_m2": 125.92,
+    "floor": 5,
+    "price_10k": 100000,
+    "deal_date": "2026-12-01",
+    "build_year": 2004,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "에이메스더리버송파",
+    "district": "삼전동",
+    "area_m2": 48.34,
+    "floor": 2,
+    "price_10k": 80500,
+    "deal_date": "2026-12-01",
+    "build_year": 2018,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "송파파인타운7단지",
+    "district": "장지동",
+    "area_m2": 84.94,
+    "floor": 8,
+    "price_10k": 195000,
+    "deal_date": "2026-12-01",
+    "build_year": 2007,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "문정래미안",
+    "district": "문정동",
+    "area_m2": 84.96,
+    "floor": 1,
+    "price_10k": 131000,
+    "deal_date": "2026-12-01",
+    "build_year": 2004,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "송파시그니처롯데캐슬",
+    "district": "거여동",
+    "area_m2": 59.98,
+    "floor": 25,
+    "price_10k": 186000,
+    "deal_date": "2026-12-01",
+    "build_year": 2021,
+    "deal_type": "중개거래"
+  }
+]

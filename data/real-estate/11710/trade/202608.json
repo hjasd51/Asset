@@ -1,5 +1,35 @@
 [
   {
+    "name": "신아",
+    "district": "풍납동",
+    "area_m2": 130.05,
+    "floor": 9,
+    "price_10k": 90000,
+    "deal_date": "2026-08-14",
+    "build_year": 1999,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "송파파밀리에더퍼스트",
+    "district": "송파동",
+    "area_m2": 59.935,
+    "floor": 2,
+    "price_10k": 150000,
+    "deal_date": "2026-08-15",
+    "build_year": 2023,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "올림픽선수기자촌3단지",
+    "district": "방이동",
+    "area_m2": 135.99,
+    "floor": 5,
+    "price_10k": 410000,
+    "deal_date": "2026-08-20",
+    "build_year": 1988,
+    "deal_type": "중개거래"
+  },
+  {
     "name": "현대백조",
     "district": "오금동",
     "area_m2": 114.36,
@@ -100,6 +130,16 @@
     "deal_type": "중개거래"
   },
   {
+    "name": "트리니엘",
+    "district": "방이동",
+    "area_m2": 40.986,
+    "floor": 3,
+    "price_10k": 64000,
+    "deal_date": "2026-08-29",
+    "build_year": 2021,
+    "deal_type": "중개거래"
+  },
+  {
     "name": "이스턴잠실",
     "district": "방이동",
     "area_m2": 29.57,
@@ -147,6 +187,16 @@
     "price_10k": 150000,
     "deal_date": "2026-08-15",
     "build_year": 2023,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "올림픽훼밀리타운",
+    "district": "문정동",
+    "area_m2": 84.705,
+    "floor": 3,
+    "price_10k": 262500,
+    "deal_date": "2026-08-28",
+    "build_year": 1988,
     "deal_type": "중개거래"
   },
   {
@@ -290,6 +340,16 @@
     "deal_type": "중개거래"
   },
   {
+    "name": "건영1",
+    "district": "문정동",
+    "area_m2": 84.39,
+    "floor": 1,
+    "price_10k": 171000,
+    "deal_date": "2026-08-31",
+    "build_year": 1996,
+    "deal_type": "중개거래"
+  },
+  {
     "name": "진넥스베르디엠",
     "district": "가락동",
     "area_m2": 59.9788,
@@ -357,6 +417,16 @@
     "price_10k": 160000,
     "deal_date": "2026-08-31",
     "build_year": 2021,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "문정시영",
+    "district": "문정동",
+    "area_m2": 39.69,
+    "floor": 12,
+    "price_10k": 113000,
+    "deal_date": "2026-08-31",
+    "build_year": 1989,
     "deal_type": "중개거래"
   },
   {
@@ -817,6 +887,26 @@
     "price_10k": 133000,
     "deal_date": "2026-08-22",
     "build_year": 1997,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "문정대우푸르지오2차",
+    "district": "문정동",
+    "area_m2": 59.57,
+    "floor": 1,
+    "price_10k": 144500,
+    "deal_date": "2026-08-22",
+    "build_year": 2001,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "동아한가람1",
+    "district": "풍납동",
+    "area_m2": 84.38,
+    "floor": 3,
+    "price_10k": 152000,
+    "deal_date": "2026-08-22",
+    "build_year": 1995,
     "deal_type": "중개거래"
   },
   {

@@ -1,0 +1,62 @@
+[
+  {
+    "name": "극동",
+    "district": "옥수동",
+    "area_m2": 84.74,
+    "floor": 14,
+    "price_10k": 185000,
+    "deal_date": "2026-12-11",
+    "build_year": 1986,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "왕십리삼성아파트",
+    "district": "마장동",
+    "area_m2": 59.76,
+    "floor": 12,
+    "price_10k": 147000,
+    "deal_date": "2026-12-11",
+    "build_year": 1996,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "트리마제",
+    "district": "성수동1가",
+    "area_m2": 25.3284,
+    "floor": 15,
+    "price_10k": 125000,
+    "deal_date": "2026-12-07",
+    "build_year": 2017,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "대림(1차)",
+    "district": "응봉동",
+    "area_m2": 113.71,
+    "floor": 8,
+    "price_10k": 225000,
+    "deal_date": "2026-12-05",
+    "build_year": 1986,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "옥수파크힐스101동~116동",
+    "district": "옥수동",
+    "area_m2": 59.88,
+    "floor": 6,
+    "price_10k": 242500,
+    "deal_date": "2026-12-01",
+    "build_year": 2016,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "극동미라주",
+    "district": "하왕십리동",
+    "area_m2": 59.4,
+    "floor": 18,
+    "price_10k": 142000,
+    "deal_date": "2026-12-03",
+    "build_year": 2001,
+    "deal_type": "중개거래"
+  }
+]

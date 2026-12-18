@@ -10,6 +10,26 @@
     "deal_type": "중개거래"
   },
   {
+    "name": "수유현대",
+    "district": "수유동",
+    "area_m2": 59.67,
+    "floor": 2,
+    "price_10k": 43000,
+    "deal_date": "2026-08-31",
+    "build_year": 2000,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "삼각산아이원",
+    "district": "미아동",
+    "area_m2": 84.705,
+    "floor": 13,
+    "price_10k": 92500,
+    "deal_date": "2026-08-28",
+    "build_year": 2003,
+    "deal_type": "중개거래"
+  },
+  {
     "name": "꿈의숲한신더휴",
     "district": "미아동",
     "area_m2": 59.9812,

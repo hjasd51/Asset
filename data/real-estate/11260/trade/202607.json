@@ -1,5 +1,15 @@
 [
   {
+    "name": "동성3",
+    "district": "신내동",
+    "area_m2": 105.93,
+    "floor": 9,
+    "price_10k": 79500,
+    "deal_date": "2026-07-02",
+    "build_year": 1997,
+    "deal_type": "중개거래"
+  },
+  {
     "name": "한일써너스빌리젠시2단지",
     "district": "망우동",
     "area_m2": 84.48,
@@ -1137,6 +1147,16 @@
     "price_10k": 101000,
     "deal_date": "2026-07-18",
     "build_year": 2017,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "상봉듀오트리스",
+    "district": "상봉동",
+    "area_m2": 150.16,
+    "floor": 33,
+    "price_10k": 149000,
+    "deal_date": "2026-07-16",
+    "build_year": 2016,
     "deal_type": "중개거래"
   },
   {

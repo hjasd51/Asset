@@ -300,6 +300,16 @@
     "deal_type": "중개거래"
   },
   {
+    "name": "목동트윈빌",
+    "district": "목동",
+    "area_m2": 201.32,
+    "floor": 30,
+    "price_10k": 340000,
+    "deal_date": "2026-08-28",
+    "build_year": 2000,
+    "deal_type": "중개거래"
+  },
+  {
     "name": "목동청구한신아파트",
     "district": "목동",
     "area_m2": 84.77,
@@ -327,6 +337,16 @@
     "price_10k": 164000,
     "deal_date": "2026-08-26",
     "build_year": 2004,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "목동신시가지7",
+    "district": "목동",
+    "area_m2": 66.6,
+    "floor": 13,
+    "price_10k": 271000,
+    "deal_date": "2026-08-28",
+    "build_year": 1986,
     "deal_type": "중개거래"
   },
   {
@@ -527,6 +547,16 @@
     "price_10k": 327000,
     "deal_date": "2026-08-24",
     "build_year": 1985,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "신트리4",
+    "district": "신정동",
+    "area_m2": 48.96,
+    "floor": 10,
+    "price_10k": 81000,
+    "deal_date": "2026-08-24",
+    "build_year": 2000,
     "deal_type": "중개거래"
   },
   {

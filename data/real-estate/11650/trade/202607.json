@@ -1,5 +1,45 @@
 [
   {
+    "name": "래미안신반포리오센트",
+    "district": "잠원동",
+    "area_m2": 84.92,
+    "floor": 31,
+    "price_10k": 400000,
+    "deal_date": "2026-07-21",
+    "build_year": 2019,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "래미안서초유니빌",
+    "district": "서초동",
+    "area_m2": 41.999,
+    "floor": 22,
+    "price_10k": 50000,
+    "deal_date": "2026-07-30",
+    "build_year": 2003,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "서초호반써밋",
+    "district": "우면동",
+    "area_m2": 118.0151,
+    "floor": 24,
+    "price_10k": 250000,
+    "deal_date": "2026-07-30",
+    "build_year": 2013,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "반포르엘",
+    "district": "잠원동",
+    "area_m2": 97.4743,
+    "floor": 17,
+    "price_10k": 572000,
+    "deal_date": "2026-07-15",
+    "build_year": 2022,
+    "deal_type": "중개거래"
+  },
+  {
     "name": "방배아크로타워",
     "district": "방배동",
     "area_m2": 52.18,
@@ -558,6 +598,16 @@
     "deal_date": "2026-07-24",
     "build_year": 2025,
     "deal_type": "중개거래"
+  },
+  {
+    "name": "한신휴플러스",
+    "district": "방배동",
+    "area_m2": 84.68,
+    "floor": 18,
+    "price_10k": 153000,
+    "deal_date": "2026-07-14",
+    "build_year": 2006,
+    "deal_type": "직거래"
   },
   {
     "name": "반포래미안아이파크",

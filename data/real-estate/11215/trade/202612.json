@@ -1,0 +1,22 @@
+[
+  {
+    "name": "광진코지웰",
+    "district": "화양동",
+    "area_m2": 15.63,
+    "floor": 3,
+    "price_10k": 14400,
+    "deal_date": "2026-12-11",
+    "build_year": 2014,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "삼성로얄아파트",
+    "district": "구의동",
+    "area_m2": 49.14,
+    "floor": 5,
+    "price_10k": 30700,
+    "deal_date": "2026-12-03",
+    "build_year": 2000,
+    "deal_type": "중개거래"
+  }
+]

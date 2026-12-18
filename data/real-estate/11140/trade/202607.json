@@ -350,6 +350,16 @@
     "deal_type": "중개거래"
   },
   {
+    "name": "쌍용남산플래티넘",
+    "district": "회현동2가",
+    "area_m2": 139.8,
+    "floor": 14,
+    "price_10k": 217000,
+    "deal_date": "2026-07-10",
+    "build_year": 2010,
+    "deal_type": "중개거래"
+  },
+  {
     "name": "현대",
     "district": "신당동",
     "area_m2": 66.6,

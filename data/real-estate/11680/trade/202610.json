@@ -1,0 +1,1802 @@
+[
+  {
+    "name": "압구정화이트빌",
+    "district": "신사동",
+    "area_m2": 46.51,
+    "floor": 7,
+    "price_10k": 60000,
+    "deal_date": "2026-10-02",
+    "build_year": 2003,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "은마",
+    "district": "대치동",
+    "area_m2": 76.79,
+    "floor": 10,
+    "price_10k": 317000,
+    "deal_date": "2026-10-29",
+    "build_year": 1979,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "은마",
+    "district": "대치동",
+    "area_m2": 76.79,
+    "floor": 3,
+    "price_10k": 315000,
+    "deal_date": "2026-10-27",
+    "build_year": 1979,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "현대6차(78~81,83,84,86,87동)",
+    "district": "압구정동",
+    "area_m2": 144.2,
+    "floor": 3,
+    "price_10k": 630000,
+    "deal_date": "2026-10-31",
+    "build_year": 1978,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "금호어울림",
+    "district": "삼성동",
+    "area_m2": 84.32,
+    "floor": 3,
+    "price_10k": 240000,
+    "deal_date": "2026-10-27",
+    "build_year": 2003,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "은마",
+    "district": "대치동",
+    "area_m2": 76.79,
+    "floor": 10,
+    "price_10k": 319000,
+    "deal_date": "2026-10-27",
+    "build_year": 1979,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "강남 더샵 포레스트",
+    "district": "수서동",
+    "area_m2": 114.4856,
+    "floor": 9,
+    "price_10k": 273000,
+    "deal_date": "2026-10-30",
+    "build_year": 2016,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "디에이치아너힐즈",
+    "district": "개포동",
+    "area_m2": 84.3558,
+    "floor": 21,
+    "price_10k": 360000,
+    "deal_date": "2026-10-24",
+    "build_year": 2019,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "청담대림이-편한세상",
+    "district": "청담동",
+    "area_m2": 113.57,
+    "floor": 8,
+    "price_10k": 300000,
+    "deal_date": "2026-10-29",
+    "build_year": 2002,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "타워팰리스2",
+    "district": "도곡동",
+    "area_m2": 164.13,
+    "floor": 44,
+    "price_10k": 575000,
+    "deal_date": "2026-10-26",
+    "build_year": 2003,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "LG선릉에클라트(B)",
+    "district": "삼성동",
+    "area_m2": 36.47,
+    "floor": 12,
+    "price_10k": 29500,
+    "deal_date": "2026-10-21",
+    "build_year": 2004,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "한보미도맨션2",
+    "district": "대치동",
+    "area_m2": 126.33,
+    "floor": 3,
+    "price_10k": 430000,
+    "deal_date": "2026-10-22",
+    "build_year": 1985,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "강남웅진베어스빌",
+    "district": "역삼동",
+    "area_m2": 18.61,
+    "floor": 13,
+    "price_10k": 37000,
+    "deal_date": "2026-10-19",
+    "build_year": 2019,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "현대10차(201,202동)",
+    "district": "압구정동",
+    "area_m2": 151.93,
+    "floor": 10,
+    "price_10k": 700000,
+    "deal_date": "2026-10-22",
+    "build_year": 1982,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "현대5차(71,72동)",
+    "district": "압구정동",
+    "area_m2": 82.23,
+    "floor": 7,
+    "price_10k": 540000,
+    "deal_date": "2026-10-26",
+    "build_year": 1977,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "대림아크로빌",
+    "district": "도곡동",
+    "area_m2": 146.754,
+    "floor": 33,
+    "price_10k": 320000,
+    "deal_date": "2026-10-17",
+    "build_year": 1999,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "은마",
+    "district": "대치동",
+    "area_m2": 84.43,
+    "floor": 14,
+    "price_10k": 350000,
+    "deal_date": "2026-10-31",
+    "build_year": 1979,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "현대8차(성수현대:91~95동)",
+    "district": "압구정동",
+    "area_m2": 107.64,
+    "floor": 5,
+    "price_10k": 490000,
+    "deal_date": "2026-10-02",
+    "build_year": 1980,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "동원스위트뷰역삼",
+    "district": "역삼동",
+    "area_m2": 84.83,
+    "floor": 4,
+    "price_10k": 139000,
+    "deal_date": "2026-10-29",
+    "build_year": 2017,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "신현대12차",
+    "district": "압구정동",
+    "area_m2": 170.38,
+    "floor": 11,
+    "price_10k": 829000,
+    "deal_date": "2026-10-17",
+    "build_year": 1982,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "은마",
+    "district": "대치동",
+    "area_m2": 76.79,
+    "floor": 13,
+    "price_10k": 319000,
+    "deal_date": "2026-10-31",
+    "build_year": 1979,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "청담자이",
+    "district": "청담동",
+    "area_m2": 50.316,
+    "floor": 11,
+    "price_10k": 255000,
+    "deal_date": "2026-10-29",
+    "build_year": 2011,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "래미안삼성1차(105-0)",
+    "district": "삼성동",
+    "area_m2": 84.95,
+    "floor": 10,
+    "price_10k": 315000,
+    "deal_date": "2026-10-27",
+    "build_year": 2005,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "현대7차(73~77,82,85동)",
+    "district": "압구정동",
+    "area_m2": 144.2,
+    "floor": 14,
+    "price_10k": 670000,
+    "deal_date": "2026-10-28",
+    "build_year": 1979,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "래미안블레스티지",
+    "district": "개포동",
+    "area_m2": 84.94,
+    "floor": 29,
+    "price_10k": 320000,
+    "deal_date": "2026-10-28",
+    "build_year": 2019,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "은마",
+    "district": "대치동",
+    "area_m2": 76.79,
+    "floor": 5,
+    "price_10k": 310000,
+    "deal_date": "2026-10-31",
+    "build_year": 1979,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "은마",
+    "district": "대치동",
+    "area_m2": 84.43,
+    "floor": 1,
+    "price_10k": 330000,
+    "deal_date": "2026-10-31",
+    "build_year": 1979,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "은마",
+    "district": "대치동",
+    "area_m2": 84.43,
+    "floor": 1,
+    "price_10k": 333000,
+    "deal_date": "2026-10-31",
+    "build_year": 1979,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "은마",
+    "district": "대치동",
+    "area_m2": 84.43,
+    "floor": 14,
+    "price_10k": 350000,
+    "deal_date": "2026-10-31",
+    "build_year": 1979,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "개포자이프레지던스",
+    "district": "개포동",
+    "area_m2": 84.5978,
+    "floor": 12,
+    "price_10k": 347000,
+    "deal_date": "2026-10-11",
+    "build_year": 2023,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "래미안포레",
+    "district": "자곡동",
+    "area_m2": 84.99,
+    "floor": 4,
+    "price_10k": 217000,
+    "deal_date": "2026-10-15",
+    "build_year": 2014,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "래미안블레스티지",
+    "district": "개포동",
+    "area_m2": 84.94,
+    "floor": 33,
+    "price_10k": 317000,
+    "deal_date": "2026-10-09",
+    "build_year": 2019,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "은마",
+    "district": "대치동",
+    "area_m2": 76.79,
+    "floor": 7,
+    "price_10k": 319000,
+    "deal_date": "2026-10-16",
+    "build_year": 1979,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "개포우성2",
+    "district": "대치동",
+    "area_m2": 127.78,
+    "floor": 10,
+    "price_10k": 500000,
+    "deal_date": "2026-10-31",
+    "build_year": 1984,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "은마",
+    "district": "대치동",
+    "area_m2": 76.79,
+    "floor": 14,
+    "price_10k": 315500,
+    "deal_date": "2026-10-21",
+    "build_year": 1979,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "우성7",
+    "district": "일원동",
+    "area_m2": 68.4,
+    "floor": 1,
+    "price_10k": 269000,
+    "deal_date": "2026-10-23",
+    "build_year": 1987,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "대치현대",
+    "district": "대치동",
+    "area_m2": 114.59,
+    "floor": 5,
+    "price_10k": 347000,
+    "deal_date": "2026-10-16",
+    "build_year": 1999,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "디에이치퍼스티어아이파크",
+    "district": "개포동",
+    "area_m2": 35,
+    "floor": 12,
+    "price_10k": 168000,
+    "deal_date": "2026-10-12",
+    "build_year": 2023,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "한보미도맨션2",
+    "district": "대치동",
+    "area_m2": 84.96,
+    "floor": 14,
+    "price_10k": 340000,
+    "deal_date": "2026-10-28",
+    "build_year": 1985,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "한보미도맨션1",
+    "district": "대치동",
+    "area_m2": 84.48,
+    "floor": 3,
+    "price_10k": 337000,
+    "deal_date": "2026-10-22",
+    "build_year": 1983,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "래미안포레",
+    "district": "자곡동",
+    "area_m2": 84.99,
+    "floor": 7,
+    "price_10k": 224000,
+    "deal_date": "2026-10-24",
+    "build_year": 2014,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "도곡렉슬",
+    "district": "도곡동",
+    "area_m2": 84.9984,
+    "floor": 8,
+    "price_10k": 365000,
+    "deal_date": "2026-10-19",
+    "build_year": 2006,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "도곡렉슬",
+    "district": "도곡동",
+    "area_m2": 84.9984,
+    "floor": 19,
+    "price_10k": 382000,
+    "deal_date": "2026-10-09",
+    "build_year": 2006,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "삼성오네뜨",
+    "district": "삼성동",
+    "area_m2": 144.43,
+    "floor": 3,
+    "price_10k": 239000,
+    "deal_date": "2026-10-29",
+    "build_year": 2004,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "까치마을",
+    "district": "수서동",
+    "area_m2": 39.6,
+    "floor": 12,
+    "price_10k": 159000,
+    "deal_date": "2026-10-24",
+    "build_year": 1993,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "도곡렉슬",
+    "district": "도곡동",
+    "area_m2": 59.9818,
+    "floor": 16,
+    "price_10k": 293000,
+    "deal_date": "2026-10-07",
+    "build_year": 2006,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "현대6차(78~81,83,84,86,87동)",
+    "district": "압구정동",
+    "area_m2": 144.7,
+    "floor": 10,
+    "price_10k": 650000,
+    "deal_date": "2026-10-30",
+    "build_year": 1978,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "도곡렉슬",
+    "district": "도곡동",
+    "area_m2": 59.9772,
+    "floor": 17,
+    "price_10k": 263000,
+    "deal_date": "2026-10-24",
+    "build_year": 2006,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "강남브리즈힐(토지임대부아파트)",
+    "district": "자곡동",
+    "area_m2": 74.44,
+    "floor": 14,
+    "price_10k": 132500,
+    "deal_date": "2026-10-29",
+    "build_year": 2014,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "성원대치2단지아파트",
+    "district": "개포동",
+    "area_m2": 33.18,
+    "floor": 14,
+    "price_10k": 147000,
+    "deal_date": "2026-10-14",
+    "build_year": 1992,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "한라비발디",
+    "district": "도곡동",
+    "area_m2": 125.0077,
+    "floor": 15,
+    "price_10k": 320000,
+    "deal_date": "2026-10-09",
+    "build_year": 2016,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "롯데캐슬프레미어",
+    "district": "삼성동",
+    "area_m2": 84.484,
+    "floor": 5,
+    "price_10k": 313000,
+    "deal_date": "2026-10-08",
+    "build_year": 2007,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "논현아트빌",
+    "district": "논현동",
+    "area_m2": 90.38,
+    "floor": 3,
+    "price_10k": 97000,
+    "deal_date": "2026-10-21",
+    "build_year": 2003,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "래미안대치팰리스",
+    "district": "대치동",
+    "area_m2": 94.49,
+    "floor": 16,
+    "price_10k": 467500,
+    "deal_date": "2026-10-14",
+    "build_year": 2015,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "은마",
+    "district": "대치동",
+    "area_m2": 84.43,
+    "floor": 3,
+    "price_10k": 343000,
+    "deal_date": "2026-10-31",
+    "build_year": 1979,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "현대14차(203,204,205,206동)",
+    "district": "압구정동",
+    "area_m2": 84.56,
+    "floor": 11,
+    "price_10k": 540000,
+    "deal_date": "2026-10-21",
+    "build_year": 1987,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "성원대치2단지아파트",
+    "district": "개포동",
+    "area_m2": 39.53,
+    "floor": 15,
+    "price_10k": 172000,
+    "deal_date": "2026-10-20",
+    "build_year": 1992,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "은마",
+    "district": "대치동",
+    "area_m2": 84.43,
+    "floor": 8,
+    "price_10k": 353000,
+    "deal_date": "2026-10-05",
+    "build_year": 1979,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "성원대치2단지아파트",
+    "district": "개포동",
+    "area_m2": 49.86,
+    "floor": 9,
+    "price_10k": 205000,
+    "deal_date": "2026-10-29",
+    "build_year": 1992,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "은마",
+    "district": "대치동",
+    "area_m2": 76.79,
+    "floor": 9,
+    "price_10k": 315000,
+    "deal_date": "2026-10-21",
+    "build_year": 1979,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "아크로힐스논현",
+    "district": "논현동",
+    "area_m2": 113.231,
+    "floor": 10,
+    "price_10k": 320000,
+    "deal_date": "2026-10-30",
+    "build_year": 2014,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "현대6차(78~81,83,84,86,87동)",
+    "district": "압구정동",
+    "area_m2": 144.7,
+    "floor": 10,
+    "price_10k": 650000,
+    "deal_date": "2026-10-30",
+    "build_year": 1978,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "삼익대청아파트",
+    "district": "개포동",
+    "area_m2": 60,
+    "floor": 13,
+    "price_10k": 228000,
+    "deal_date": "2026-10-31",
+    "build_year": 1992,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "현대14차(203,204,205,206동)",
+    "district": "압구정동",
+    "area_m2": 84.98,
+    "floor": 6,
+    "price_10k": 510000,
+    "deal_date": "2026-10-29",
+    "build_year": 1987,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "강남브리즈힐(토지임대부아파트)",
+    "district": "자곡동",
+    "area_m2": 74.04,
+    "floor": 6,
+    "price_10k": 128000,
+    "deal_date": "2026-10-22",
+    "build_year": 2014,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "삼성",
+    "district": "수서동",
+    "area_m2": 84.97,
+    "floor": 11,
+    "price_10k": 249900,
+    "deal_date": "2026-10-30",
+    "build_year": 1997,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "강남한양수자인(4단지)",
+    "district": "자곡동",
+    "area_m2": 59.97,
+    "floor": 7,
+    "price_10k": 116000,
+    "deal_date": "2026-10-30",
+    "build_year": 2014,
+    "deal_type": "직거래"
+  },
+  {
+    "name": "선경1차(1동-7동)",
+    "district": "대치동",
+    "area_m2": 136.68,
+    "floor": 10,
+    "price_10k": 510000,
+    "deal_date": "2026-10-28",
+    "build_year": 1983,
+    "deal_type": "직거래"
+  },
+  {
+    "name": "은마",
+    "district": "대치동",
+    "area_m2": 76.79,
+    "floor": 1,
+    "price_10k": 304500,
+    "deal_date": "2026-10-30",
+    "build_year": 1979,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "신동아(22)",
+    "district": "논현동",
+    "area_m2": 114.34,
+    "floor": 12,
+    "price_10k": 263000,
+    "deal_date": "2026-10-19",
+    "build_year": 1997,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "우림루미아트",
+    "district": "삼성동",
+    "area_m2": 127.18,
+    "floor": 2,
+    "price_10k": 260000,
+    "deal_date": "2026-10-27",
+    "build_year": 2005,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "신동아(22)",
+    "district": "논현동",
+    "area_m2": 84.52,
+    "floor": 4,
+    "price_10k": 236000,
+    "deal_date": "2026-10-29",
+    "build_year": 1997,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "삼성",
+    "district": "수서동",
+    "area_m2": 84.97,
+    "floor": 5,
+    "price_10k": 250000,
+    "deal_date": "2026-10-29",
+    "build_year": 1997,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "은마",
+    "district": "대치동",
+    "area_m2": 76.79,
+    "floor": 14,
+    "price_10k": 313000,
+    "deal_date": "2026-10-19",
+    "build_year": 1979,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "아름빌(889-74)",
+    "district": "대치동",
+    "area_m2": 30.46,
+    "floor": 8,
+    "price_10k": 22000,
+    "deal_date": "2026-10-13",
+    "build_year": 2003,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "우민",
+    "district": "논현동",
+    "area_m2": 74.758,
+    "floor": 3,
+    "price_10k": 143000,
+    "deal_date": "2026-10-29",
+    "build_year": 2002,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "성원대치2단지아파트",
+    "district": "개포동",
+    "area_m2": 49.86,
+    "floor": 1,
+    "price_10k": 140000,
+    "deal_date": "2026-10-29",
+    "build_year": 1992,
+    "deal_type": "직거래"
+  },
+  {
+    "name": "신동아(22)",
+    "district": "논현동",
+    "area_m2": 35.73,
+    "floor": 7,
+    "price_10k": 138000,
+    "deal_date": "2026-10-22",
+    "build_year": 1997,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "한스빌(836)",
+    "district": "역삼동",
+    "area_m2": 39.89,
+    "floor": 9,
+    "price_10k": 47500,
+    "deal_date": "2026-10-28",
+    "build_year": 1996,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "성원대치2단지아파트",
+    "district": "개포동",
+    "area_m2": 33.18,
+    "floor": 14,
+    "price_10k": 142000,
+    "deal_date": "2026-10-26",
+    "build_year": 1992,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "신현대11차",
+    "district": "압구정동",
+    "area_m2": 183.41,
+    "floor": 12,
+    "price_10k": 920000,
+    "deal_date": "2026-10-19",
+    "build_year": 1983,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "현대힐스테이트2단지",
+    "district": "삼성동",
+    "area_m2": 84.435,
+    "floor": 9,
+    "price_10k": 317000,
+    "deal_date": "2026-10-11",
+    "build_year": 2008,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "은마",
+    "district": "대치동",
+    "area_m2": 76.79,
+    "floor": 10,
+    "price_10k": 319000,
+    "deal_date": "2026-10-27",
+    "build_year": 1979,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "LG선릉에클라트(B)",
+    "district": "삼성동",
+    "area_m2": 36.35,
+    "floor": 12,
+    "price_10k": 31000,
+    "deal_date": "2026-10-07",
+    "build_year": 2004,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "대우디오빌",
+    "district": "역삼동",
+    "area_m2": 30.03,
+    "floor": 16,
+    "price_10k": 23500,
+    "deal_date": "2026-10-23",
+    "build_year": 2002,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "동부센트레빌",
+    "district": "대치동",
+    "area_m2": 121.74,
+    "floor": 16,
+    "price_10k": 510000,
+    "deal_date": "2026-10-02",
+    "build_year": 2005,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "은마",
+    "district": "대치동",
+    "area_m2": 76.79,
+    "floor": 11,
+    "price_10k": 319000,
+    "deal_date": "2026-10-12",
+    "build_year": 1979,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "압구정케이씨씨(622-1)",
+    "district": "신사동",
+    "area_m2": 107.75,
+    "floor": 7,
+    "price_10k": 280000,
+    "deal_date": "2026-10-05",
+    "build_year": 2004,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "까치마을",
+    "district": "수서동",
+    "area_m2": 39.6,
+    "floor": 3,
+    "price_10k": 156000,
+    "deal_date": "2026-10-26",
+    "build_year": 1993,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "은마",
+    "district": "대치동",
+    "area_m2": 76.79,
+    "floor": 5,
+    "price_10k": 320000,
+    "deal_date": "2026-10-26",
+    "build_year": 1979,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "한화진넥스빌",
+    "district": "역삼동",
+    "area_m2": 43.58,
+    "floor": 8,
+    "price_10k": 47000,
+    "deal_date": "2026-10-17",
+    "build_year": 2001,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "은마",
+    "district": "대치동",
+    "area_m2": 76.79,
+    "floor": 5,
+    "price_10k": 310000,
+    "deal_date": "2026-10-08",
+    "build_year": 1979,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "현대그린1",
+    "district": "도곡동",
+    "area_m2": 84.93,
+    "floor": 10,
+    "price_10k": 220000,
+    "deal_date": "2026-10-09",
+    "build_year": 2006,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "신현대9차",
+    "district": "압구정동",
+    "area_m2": 152.39,
+    "floor": 4,
+    "price_10k": 690000,
+    "deal_date": "2026-10-24",
+    "build_year": 1982,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "래미안블레스티지",
+    "district": "개포동",
+    "area_m2": 59.967,
+    "floor": 16,
+    "price_10k": 268000,
+    "deal_date": "2026-10-26",
+    "build_year": 2019,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "도곡렉슬",
+    "district": "도곡동",
+    "area_m2": 59.9818,
+    "floor": 4,
+    "price_10k": 286000,
+    "deal_date": "2026-10-02",
+    "build_year": 2006,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "압구정대원칸타빌아파트",
+    "district": "신사동",
+    "area_m2": 97.08,
+    "floor": 14,
+    "price_10k": 190000,
+    "deal_date": "2026-10-23",
+    "build_year": 2001,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "강남자곡 힐스테이트",
+    "district": "자곡동",
+    "area_m2": 74.8,
+    "floor": 3,
+    "price_10k": 168800,
+    "deal_date": "2026-10-26",
+    "build_year": 2015,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "로데오현대",
+    "district": "신사동",
+    "area_m2": 91.08,
+    "floor": 15,
+    "price_10k": 191500,
+    "deal_date": "2026-10-20",
+    "build_year": 1998,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "삼성동힐스테이트 1단지",
+    "district": "삼성동",
+    "area_m2": 84.236,
+    "floor": 14,
+    "price_10k": 340000,
+    "deal_date": "2026-10-02",
+    "build_year": 2008,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "상지리츠빌(1호라인)",
+    "district": "역삼동",
+    "area_m2": 153.65,
+    "floor": 13,
+    "price_10k": 292000,
+    "deal_date": "2026-10-08",
+    "build_year": 2004,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "금호어울림",
+    "district": "역삼동",
+    "area_m2": 133.77,
+    "floor": 4,
+    "price_10k": 258000,
+    "deal_date": "2026-10-25",
+    "build_year": 2003,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "청담대림이-편한세상",
+    "district": "청담동",
+    "area_m2": 81.84,
+    "floor": 17,
+    "price_10k": 250000,
+    "deal_date": "2026-10-22",
+    "build_year": 2002,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "롯데캐슬리베",
+    "district": "대치동",
+    "area_m2": 121.0894,
+    "floor": 5,
+    "price_10k": 351000,
+    "deal_date": "2026-10-12",
+    "build_year": 2008,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "개포자이프레지던스",
+    "district": "개포동",
+    "area_m2": 59.9751,
+    "floor": 14,
+    "price_10k": 290000,
+    "deal_date": "2026-10-17",
+    "build_year": 2023,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "개포자이프레지던스",
+    "district": "개포동",
+    "area_m2": 84.5978,
+    "floor": 32,
+    "price_10k": 355000,
+    "deal_date": "2026-10-23",
+    "build_year": 2023,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "개포래미안포레스트",
+    "district": "개포동",
+    "area_m2": 84.83,
+    "floor": 34,
+    "price_10k": 330000,
+    "deal_date": "2026-10-23",
+    "build_year": 2020,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "현대3차(61~64동)",
+    "district": "압구정동",
+    "area_m2": 82.5,
+    "floor": 2,
+    "price_10k": 462000,
+    "deal_date": "2026-10-01",
+    "build_year": 1976,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "한양4",
+    "district": "압구정동",
+    "area_m2": 102.81,
+    "floor": 1,
+    "price_10k": 430000,
+    "deal_date": "2026-10-17",
+    "build_year": 1978,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "롯데캐슬프레미어",
+    "district": "삼성동",
+    "area_m2": 121.931,
+    "floor": 2,
+    "price_10k": 385000,
+    "deal_date": "2026-10-15",
+    "build_year": 2007,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "대치SKVIEW",
+    "district": "대치동",
+    "area_m2": 93.4,
+    "floor": 11,
+    "price_10k": 407000,
+    "deal_date": "2026-10-22",
+    "build_year": 2017,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "성원대치2단지아파트",
+    "district": "개포동",
+    "area_m2": 49.86,
+    "floor": 9,
+    "price_10k": 202500,
+    "deal_date": "2026-10-06",
+    "build_year": 1992,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "디에이치아너힐즈",
+    "district": "개포동",
+    "area_m2": 84.3558,
+    "floor": 5,
+    "price_10k": 348000,
+    "deal_date": "2026-10-13",
+    "build_year": 2019,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "신동아(22)",
+    "district": "논현동",
+    "area_m2": 35.73,
+    "floor": 7,
+    "price_10k": 138000,
+    "deal_date": "2026-10-22",
+    "build_year": 1997,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "강남엘에이치1단지",
+    "district": "세곡동",
+    "area_m2": 74.74,
+    "floor": 6,
+    "price_10k": 185000,
+    "deal_date": "2026-10-03",
+    "build_year": 2013,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "현대까르띠에710",
+    "district": "역삼동",
+    "area_m2": 149.7,
+    "floor": 2,
+    "price_10k": 330000,
+    "deal_date": "2026-10-02",
+    "build_year": 2001,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "강남자곡 힐스테이트",
+    "district": "자곡동",
+    "area_m2": 84.39,
+    "floor": 7,
+    "price_10k": 165000,
+    "deal_date": "2026-10-22",
+    "build_year": 2015,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "삼성파크",
+    "district": "삼성동",
+    "area_m2": 107.38,
+    "floor": 4,
+    "price_10k": 235000,
+    "deal_date": "2026-10-16",
+    "build_year": 2001,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "은마",
+    "district": "대치동",
+    "area_m2": 76.79,
+    "floor": 2,
+    "price_10k": 308500,
+    "deal_date": "2026-10-22",
+    "build_year": 1979,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "은마",
+    "district": "대치동",
+    "area_m2": 76.79,
+    "floor": 9,
+    "price_10k": 312000,
+    "deal_date": "2026-10-02",
+    "build_year": 1979,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "테헤란로대우아이빌(891-6)",
+    "district": "대치동",
+    "area_m2": 33.11,
+    "floor": 3,
+    "price_10k": 34000,
+    "deal_date": "2026-10-17",
+    "build_year": 2004,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "신현대9차",
+    "district": "압구정동",
+    "area_m2": 111.38,
+    "floor": 6,
+    "price_10k": 559000,
+    "deal_date": "2026-10-19",
+    "build_year": 1982,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "마일스디오빌",
+    "district": "논현동",
+    "area_m2": 36.29,
+    "floor": 14,
+    "price_10k": 35000,
+    "deal_date": "2026-10-01",
+    "build_year": 2004,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "신현대12차",
+    "district": "압구정동",
+    "area_m2": 182.95,
+    "floor": 6,
+    "price_10k": 920000,
+    "deal_date": "2026-10-21",
+    "build_year": 1982,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "LG선릉에클라트(A)",
+    "district": "삼성동",
+    "area_m2": 36.16,
+    "floor": 4,
+    "price_10k": 34100,
+    "deal_date": "2026-10-19",
+    "build_year": 2003,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "현대8차(성수현대:91~95동)",
+    "district": "압구정동",
+    "area_m2": 111.5,
+    "floor": 2,
+    "price_10k": 460000,
+    "deal_date": "2026-10-21",
+    "build_year": 1980,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "은마",
+    "district": "대치동",
+    "area_m2": 84.43,
+    "floor": 3,
+    "price_10k": 343000,
+    "deal_date": "2026-10-06",
+    "build_year": 1979,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "현대2",
+    "district": "개포동",
+    "area_m2": 165.08,
+    "floor": 1,
+    "price_10k": 370000,
+    "deal_date": "2026-10-21",
+    "build_year": 1986,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "성원대치2단지아파트",
+    "district": "개포동",
+    "area_m2": 33.18,
+    "floor": 4,
+    "price_10k": 142000,
+    "deal_date": "2026-10-20",
+    "build_year": 1992,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "한보미도맨션1",
+    "district": "대치동",
+    "area_m2": 191.07,
+    "floor": 1,
+    "price_10k": 542500,
+    "deal_date": "2026-10-09",
+    "build_year": 1983,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "신동아",
+    "district": "수서동",
+    "area_m2": 33.18,
+    "floor": 5,
+    "price_10k": 149000,
+    "deal_date": "2026-10-02",
+    "build_year": 1992,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "강남자곡아이파크",
+    "district": "자곡동",
+    "area_m2": 59.96,
+    "floor": 5,
+    "price_10k": 196000,
+    "deal_date": "2026-10-05",
+    "build_year": 2014,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "도곡렉슬",
+    "district": "도곡동",
+    "area_m2": 84.9231,
+    "floor": 2,
+    "price_10k": 356000,
+    "deal_date": "2026-10-13",
+    "build_year": 2006,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "개포자이프레지던스",
+    "district": "개포동",
+    "area_m2": 59.9751,
+    "floor": 23,
+    "price_10k": 296000,
+    "deal_date": "2026-10-19",
+    "build_year": 2023,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "한스빌(836)",
+    "district": "역삼동",
+    "area_m2": 39.89,
+    "floor": 9,
+    "price_10k": 47000,
+    "deal_date": "2026-10-10",
+    "build_year": 1996,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "삼성동센트럴아이파크",
+    "district": "삼성동",
+    "area_m2": 84.99,
+    "floor": 25,
+    "price_10k": 389000,
+    "deal_date": "2026-10-19",
+    "build_year": 2018,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "현대8차(성수현대:91~95동)",
+    "district": "압구정동",
+    "area_m2": 163.67,
+    "floor": 12,
+    "price_10k": 715000,
+    "deal_date": "2026-10-17",
+    "build_year": 1980,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "현대2차(10,11,20,23,24,25동)",
+    "district": "압구정동",
+    "area_m2": 160.28,
+    "floor": 11,
+    "price_10k": 900000,
+    "deal_date": "2026-10-16",
+    "build_year": 1976,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "상록수",
+    "district": "일원동",
+    "area_m2": 84.95,
+    "floor": 5,
+    "price_10k": 280000,
+    "deal_date": "2026-10-17",
+    "build_year": 1993,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "은마",
+    "district": "대치동",
+    "area_m2": 76.79,
+    "floor": 10,
+    "price_10k": 315500,
+    "deal_date": "2026-10-01",
+    "build_year": 1979,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "도곡1차아이파크",
+    "district": "도곡동",
+    "area_m2": 84.122,
+    "floor": 13,
+    "price_10k": 250000,
+    "deal_date": "2026-10-16",
+    "build_year": 2007,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "동현아파트1~6",
+    "district": "논현동",
+    "area_m2": 84.92,
+    "floor": 6,
+    "price_10k": 260000,
+    "deal_date": "2026-10-16",
+    "build_year": 1985,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "강남 더샵 포레스트",
+    "district": "수서동",
+    "area_m2": 124.5792,
+    "floor": 8,
+    "price_10k": 340000,
+    "deal_date": "2026-10-15",
+    "build_year": 2016,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "강남자곡 힐스테이트",
+    "district": "자곡동",
+    "area_m2": 51.99,
+    "floor": 7,
+    "price_10k": 138500,
+    "deal_date": "2026-10-15",
+    "build_year": 2015,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "한스빌(836)",
+    "district": "역삼동",
+    "area_m2": 39.89,
+    "floor": 8,
+    "price_10k": 45500,
+    "deal_date": "2026-10-14",
+    "build_year": 1996,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "현대8차(성수현대:91~95동)",
+    "district": "압구정동",
+    "area_m2": 163.67,
+    "floor": 7,
+    "price_10k": 674000,
+    "deal_date": "2026-10-13",
+    "build_year": 1980,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "신동아",
+    "district": "수서동",
+    "area_m2": 33.18,
+    "floor": 5,
+    "price_10k": 149000,
+    "deal_date": "2026-10-06",
+    "build_year": 1992,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "성원대치2단지아파트",
+    "district": "개포동",
+    "area_m2": 33.18,
+    "floor": 14,
+    "price_10k": 147000,
+    "deal_date": "2026-10-14",
+    "build_year": 1992,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "신동아",
+    "district": "수서동",
+    "area_m2": 39.51,
+    "floor": 4,
+    "price_10k": 167000,
+    "deal_date": "2026-10-09",
+    "build_year": 1992,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "선릉역대우아이빌(890-49)",
+    "district": "대치동",
+    "area_m2": 20.37,
+    "floor": 10,
+    "price_10k": 10000,
+    "deal_date": "2026-10-09",
+    "build_year": 2004,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "프리빌리지",
+    "district": "역삼동",
+    "area_m2": 49.98,
+    "floor": 4,
+    "price_10k": 63000,
+    "deal_date": "2026-10-14",
+    "build_year": 2017,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "은마",
+    "district": "대치동",
+    "area_m2": 84.43,
+    "floor": 3,
+    "price_10k": 340000,
+    "deal_date": "2026-10-03",
+    "build_year": 1979,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "까치마을",
+    "district": "수서동",
+    "area_m2": 39.6,
+    "floor": 15,
+    "price_10k": 160000,
+    "deal_date": "2026-10-07",
+    "build_year": 1993,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "신현대11차",
+    "district": "압구정동",
+    "area_m2": 183.41,
+    "floor": 4,
+    "price_10k": 930000,
+    "deal_date": "2026-10-08",
+    "build_year": 1983,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "은마",
+    "district": "대치동",
+    "area_m2": 84.43,
+    "floor": 2,
+    "price_10k": 347000,
+    "deal_date": "2026-10-12",
+    "build_year": 1979,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "동현아파트1~6",
+    "district": "논현동",
+    "area_m2": 84.92,
+    "floor": 10,
+    "price_10k": 284000,
+    "deal_date": "2026-10-12",
+    "build_year": 1985,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "삼환(101동)",
+    "district": "청담동",
+    "area_m2": 57.78,
+    "floor": 2,
+    "price_10k": 142000,
+    "deal_date": "2026-10-12",
+    "build_year": 1999,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "도곡렉슬",
+    "district": "도곡동",
+    "area_m2": 59.9772,
+    "floor": 2,
+    "price_10k": 245000,
+    "deal_date": "2026-10-10",
+    "build_year": 2006,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "신현대12차",
+    "district": "압구정동",
+    "area_m2": 182.95,
+    "floor": 6,
+    "price_10k": 880000,
+    "deal_date": "2026-10-14",
+    "build_year": 1982,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "도곡렉슬",
+    "district": "도곡동",
+    "area_m2": 59.9772,
+    "floor": 22,
+    "price_10k": 263000,
+    "deal_date": "2026-10-10",
+    "build_year": 2006,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "래미안블레스티지",
+    "district": "개포동",
+    "area_m2": 49.909,
+    "floor": 10,
+    "price_10k": 245000,
+    "deal_date": "2026-10-10",
+    "build_year": 2019,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "개포래미안포레스트",
+    "district": "개포동",
+    "area_m2": 59.92,
+    "floor": 12,
+    "price_10k": 278000,
+    "deal_date": "2026-10-09",
+    "build_year": 2020,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "도곡스타클래스",
+    "district": "도곡동",
+    "area_m2": 112.75,
+    "floor": 8,
+    "price_10k": 184000,
+    "deal_date": "2026-10-09",
+    "build_year": 2007,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "시티프라디움더강남2",
+    "district": "역삼동",
+    "area_m2": 49.1882,
+    "floor": 6,
+    "price_10k": 104000,
+    "deal_date": "2026-10-08",
+    "build_year": 2022,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "강남자곡아이파크",
+    "district": "자곡동",
+    "area_m2": 74.97,
+    "floor": 8,
+    "price_10k": 219500,
+    "deal_date": "2026-10-07",
+    "build_year": 2014,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "강남한양수자인(4단지)",
+    "district": "자곡동",
+    "area_m2": 84.99,
+    "floor": 4,
+    "price_10k": 221500,
+    "deal_date": "2026-10-05",
+    "build_year": 2014,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "도곡렉슬",
+    "district": "도곡동",
+    "area_m2": 59.9818,
+    "floor": 16,
+    "price_10k": 293000,
+    "deal_date": "2026-10-07",
+    "build_year": 2006,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "강남자곡아이파크",
+    "district": "자곡동",
+    "area_m2": 84.83,
+    "floor": 14,
+    "price_10k": 229500,
+    "deal_date": "2026-10-07",
+    "build_year": 2014,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "삼익대청아파트",
+    "district": "개포동",
+    "area_m2": 51.12,
+    "floor": 9,
+    "price_10k": 210000,
+    "deal_date": "2026-10-06",
+    "build_year": 1992,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "래미안삼성1차(103-22)",
+    "district": "삼성동",
+    "area_m2": 141.53,
+    "floor": 15,
+    "price_10k": 365000,
+    "deal_date": "2026-10-01",
+    "build_year": 2006,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "성원대치2단지아파트",
+    "district": "개포동",
+    "area_m2": 33.18,
+    "floor": 11,
+    "price_10k": 149500,
+    "deal_date": "2026-10-05",
+    "build_year": 1992,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "아크로힐스논현",
+    "district": "논현동",
+    "area_m2": 84.13,
+    "floor": 23,
+    "price_10k": 308500,
+    "deal_date": "2026-10-02",
+    "build_year": 2014,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "은마",
+    "district": "대치동",
+    "area_m2": 76.79,
+    "floor": 13,
+    "price_10k": 314000,
+    "deal_date": "2026-10-02",
+    "build_year": 1979,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "프리마빌",
+    "district": "역삼동",
+    "area_m2": 135.01,
+    "floor": 5,
+    "price_10k": 145000,
+    "deal_date": "2026-10-02",
+    "build_year": 2003,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "강남데시앙포레",
+    "district": "수서동",
+    "area_m2": 59.97,
+    "floor": 3,
+    "price_10k": 228700,
+    "deal_date": "2026-10-03",
+    "build_year": 2014,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "개포래미안포레스트",
+    "district": "개포동",
+    "area_m2": 59.92,
+    "floor": 7,
+    "price_10k": 264500,
+    "deal_date": "2026-10-02",
+    "build_year": 2020,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "대치현대",
+    "district": "대치동",
+    "area_m2": 59.82,
+    "floor": 3,
+    "price_10k": 240000,
+    "deal_date": "2026-10-02",
+    "build_year": 1999,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "개포주공6단지",
+    "district": "개포동",
+    "area_m2": 60.13,
+    "floor": 3,
+    "price_10k": 302000,
+    "deal_date": "2026-10-01",
+    "build_year": 1983,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "강남데시앙포레",
+    "district": "수서동",
+    "area_m2": 84.86,
+    "floor": 4,
+    "price_10k": 247000,
+    "deal_date": "2026-10-02",
+    "build_year": 2014,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "선릉역풍림아이원레몬",
+    "district": "대치동",
+    "area_m2": 76.73,
+    "floor": 11,
+    "price_10k": 98000,
+    "deal_date": "2026-10-10",
+    "build_year": 2006,
+    "deal_type": "중개거래"
+  }
+]

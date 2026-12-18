@@ -1,5 +1,45 @@
 [
   {
+    "name": "삼정코아",
+    "district": "방화동",
+    "area_m2": 83.23,
+    "floor": 11,
+    "price_10k": 60000,
+    "deal_date": "2026-07-07",
+    "build_year": 2004,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "주공10",
+    "district": "등촌동",
+    "area_m2": 58.14,
+    "floor": 4,
+    "price_10k": 113800,
+    "deal_date": "2026-07-29",
+    "build_year": 1995,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "벽산",
+    "district": "마곡동",
+    "area_m2": 59.98,
+    "floor": 4,
+    "price_10k": 86600,
+    "deal_date": "2026-07-14",
+    "build_year": 1999,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "화곡푸르지오",
+    "district": "화곡동",
+    "area_m2": 125.021,
+    "floor": 1,
+    "price_10k": 114000,
+    "deal_date": "2026-07-02",
+    "build_year": 2002,
+    "deal_type": "중개거래"
+  },
+  {
     "name": "마곡루나플라체",
     "district": "등촌동",
     "area_m2": 22.05,
@@ -177,6 +217,16 @@
     "price_10k": 165000,
     "deal_date": "2026-07-22",
     "build_year": 2021,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "천우명덕",
+    "district": "내발산동",
+    "area_m2": 84.94,
+    "floor": 1,
+    "price_10k": 67000,
+    "deal_date": "2026-07-13",
+    "build_year": 2004,
     "deal_type": "중개거래"
   },
   {
@@ -1037,6 +1087,16 @@
     "price_10k": 64300,
     "deal_date": "2026-07-26",
     "build_year": 2024,
+    "deal_type": "직거래"
+  },
+  {
+    "name": "DH팰리스",
+    "district": "염창동",
+    "area_m2": 84.98,
+    "floor": 12,
+    "price_10k": 104000,
+    "deal_date": "2026-07-10",
+    "build_year": 2022,
     "deal_type": "직거래"
   },
   {
@@ -2250,6 +2310,16 @@
     "deal_type": "중개거래"
   },
   {
+    "name": "강서센트레빌3차",
+    "district": "방화동",
+    "area_m2": 59.83,
+    "floor": 5,
+    "price_10k": 82000,
+    "deal_date": "2026-07-13",
+    "build_year": 2009,
+    "deal_type": "중개거래"
+  },
+  {
     "name": "더트루엘마곡HQ",
     "district": "공항동",
     "area_m2": 48.3293,
@@ -2557,6 +2627,16 @@
     "price_10k": 111000,
     "deal_date": "2026-07-13",
     "build_year": 2001,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "천우명덕",
+    "district": "내발산동",
+    "area_m2": 84.94,
+    "floor": 1,
+    "price_10k": 67000,
+    "deal_date": "2026-07-13",
+    "build_year": 2004,
     "deal_type": "중개거래"
   },
   {

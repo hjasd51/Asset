@@ -1,5 +1,25 @@
 [
   {
+    "name": "두산위브트레지움2차",
+    "district": "상도동",
+    "area_m2": 84.8032,
+    "floor": 13,
+    "price_10k": 195000,
+    "deal_date": "2026-07-28",
+    "build_year": 2016,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "상도1차갑을명가",
+    "district": "상도동",
+    "area_m2": 62.69,
+    "floor": 2,
+    "price_10k": 67500,
+    "deal_date": "2026-07-11",
+    "build_year": 2006,
+    "deal_type": "중개거래"
+  },
+  {
     "name": "삼성래미안",
     "district": "본동",
     "area_m2": 59.9843,
@@ -1447,6 +1467,16 @@
     "price_10k": 89000,
     "deal_date": "2026-07-14",
     "build_year": 1995,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "상도휴엔하임",
+    "district": "상도동",
+    "area_m2": 14.7,
+    "floor": 7,
+    "price_10k": 14300,
+    "deal_date": "2026-07-12",
+    "build_year": 2016,
     "deal_type": "중개거래"
   },
   {

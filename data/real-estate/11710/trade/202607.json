@@ -1,5 +1,25 @@
 [
   {
+    "name": "장미3",
+    "district": "신천동",
+    "area_m2": 134.16,
+    "floor": 12,
+    "price_10k": 405000,
+    "deal_date": "2026-07-15",
+    "build_year": 1984,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "트리지움",
+    "district": "잠실동",
+    "area_m2": 84.95,
+    "floor": 21,
+    "price_10k": 328000,
+    "deal_date": "2026-07-22",
+    "build_year": 2007,
+    "deal_type": "중개거래"
+  },
+  {
     "name": "장미1",
     "district": "신천동",
     "area_m2": 82.45,
@@ -7,6 +27,26 @@
     "price_10k": 335000,
     "deal_date": "2026-07-25",
     "build_year": 1979,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "장미1",
+    "district": "신천동",
+    "area_m2": 82.45,
+    "floor": 8,
+    "price_10k": 335000,
+    "deal_date": "2026-07-25",
+    "build_year": 1979,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "코오롱아파트",
+    "district": "방이동",
+    "area_m2": 84.95,
+    "floor": 10,
+    "price_10k": 215000,
+    "deal_date": "2026-07-11",
+    "build_year": 1991,
     "deal_type": "중개거래"
   },
   {
@@ -510,6 +550,16 @@
     "deal_type": "중개거래"
   },
   {
+    "name": "문정대우푸르지오1차",
+    "district": "문정동",
+    "area_m2": 59.84,
+    "floor": 13,
+    "price_10k": 162800,
+    "deal_date": "2026-07-31",
+    "build_year": 1999,
+    "deal_type": "중개거래"
+  },
+  {
     "name": "래미안송파파인탑",
     "district": "송파동",
     "area_m2": 53.36,
@@ -547,6 +597,16 @@
     "price_10k": 261000,
     "deal_date": "2026-07-25",
     "build_year": 1984,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "장미2",
+    "district": "신천동",
+    "area_m2": 99,
+    "floor": 14,
+    "price_10k": 350000,
+    "deal_date": "2026-07-31",
+    "build_year": 1979,
     "deal_type": "중개거래"
   },
   {
@@ -637,6 +697,16 @@
     "price_10k": 225500,
     "deal_date": "2026-07-30",
     "build_year": 2012,
+    "deal_type": "중개거래"
+  },
+  {
+    "name": "파크리오",
+    "district": "신천동",
+    "area_m2": 59.86,
+    "floor": 1,
+    "price_10k": 254000,
+    "deal_date": "2026-07-29",
+    "build_year": 2008,
     "deal_type": "중개거래"
   },
   {
