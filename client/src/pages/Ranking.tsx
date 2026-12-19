@@ -252,7 +252,7 @@ function DongDetail({
   }
 
   return (
-    <div className="mx-auto max-w-screen-xl px-4 py-8 space-y-6">
+    <div className="mx-auto max-w-6xl px-4 py-8 space-y-6">
       {/* 브레드크럼 + 제목 */}
       <div className="space-y-1">
         <button
@@ -471,7 +471,7 @@ export default function Ranking() {
   const selectedMonthLabel = `${dealYmd.slice(0, 4)}년 ${parseInt(dealYmd.slice(4))}월`
 
   return (
-    <div className="mx-auto max-w-screen-xl px-4 py-8 space-y-6">
+    <div className="mx-auto max-w-6xl px-4 py-8 space-y-6">
       <h1 className="text-2xl font-bold">지역 랭킹</h1>
 
       {/* 필터 바 */}

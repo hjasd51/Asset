@@ -26,13 +26,13 @@ export default function Header() {
 
   return (
     <header className="sticky top-0 z-50 border-b border-[var(--border-color)] bg-[var(--bg-surface)]/95 backdrop-blur supports-[backdrop-filter]:bg-[var(--bg-surface)]/80">
-      <div className="mx-auto max-w-screen-xl px-4">
-        <div className="flex h-12 items-center gap-4">
+      <div className="mx-auto max-w-6xl px-4">
+        <div className="flex h-14 items-center gap-4">
           <NavLink to="/" className="flex items-center gap-2 font-semibold text-[var(--text-primary)] shrink-0">
-            <Building2 className="h-5 w-5" />
+            <Building2 className="h-6 w-6" />
             <span className="hidden sm:inline">부동산 인사이트</span>
           </NavLink>
-          <nav aria-label="대분류" className="flex flex-1 items-center gap-1 overflow-x-auto text-sm">
+          <nav aria-label="대분류" className="flex flex-1 items-center gap-1 overflow-x-auto text-base">
             {NAV_GROUPS.map((group) => {
               const isActive = group.id === activeGroup.id
               return (
@@ -41,7 +41,7 @@ export default function Header() {
                   to={resolveGroupTarget(group.id)}
                   aria-current={isActive ? 'page' : undefined}
                   className={cn(
-                    'whitespace-nowrap rounded-md px-3 py-1.5 font-medium transition-colors hover:bg-[var(--bg-muted)] hover:text-[var(--text-primary)]',
+                    'whitespace-nowrap rounded-md px-4 py-2 font-medium transition-colors hover:bg-[var(--bg-muted)] hover:text-[var(--text-primary)]',
                     isActive ? 'bg-[var(--text-primary)] text-[var(--bg-surface)] hover:bg-[var(--text-primary)] hover:text-[var(--bg-surface)]' : 'text-[var(--text-secondary)]'
                   )}
                 >
@@ -55,11 +55,11 @@ export default function Header() {
             aria-label="다크 모드 전환"
             className="shrink-0 rounded-md p-2 text-[var(--text-secondary)] hover:bg-[var(--bg-muted)] hover:text-[var(--text-primary)] transition-colors"
           >
-            {dark ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
+            {dark ? <Sun className="h-5 w-5" /> : <Moon className="h-5 w-5" />}
           </button>
         </div>
 
-        <nav aria-label={`${activeGroup.label} 하위 탭`} className="-mb-px flex items-center gap-0.5 overflow-x-auto text-sm">
+        <nav aria-label={`${activeGroup.label} 하위 탭`} className="-mb-px flex items-center gap-0.5 overflow-x-auto text-base">
           {activeGroup.items.map(({ to, label, end }) => (
             <NavLink
               key={to}
@@ -67,7 +67,7 @@ export default function Header() {
               end={end}
               className={({ isActive }) =>
                 cn(
-                  'whitespace-nowrap border-b-2 px-3 py-2 transition-colors hover:text-[var(--text-primary)]',
+                  'whitespace-nowrap border-b-2 px-4 py-3 transition-colors hover:text-[var(--text-primary)]',
                   isActive
                     ? 'border-[var(--text-primary)] font-medium text-[var(--text-primary)]'
                     : 'border-transparent text-[var(--text-secondary)]'

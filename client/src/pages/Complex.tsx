@@ -656,7 +656,7 @@ export default function Complex() {
   }
 
   return (
-    <div className="mx-auto max-w-screen-xl px-4 py-8 space-y-5">
+    <div className="mx-auto max-w-6xl px-4 py-8 space-y-5">
       <h1 className="text-2xl font-bold text-[var(--text-primary)]">단지 시세</h1>
 
       {/* 검색 */}

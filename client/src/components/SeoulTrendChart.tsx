@@ -91,7 +91,7 @@ function makeYearTierPlugin(yearAvgPrice: Map<string, number>) {
       ctx.save()
       ctx.textAlign = 'center'
       ctx.textBaseline = 'top'
-      ctx.font = '10px sans-serif'
+      ctx.font = '12px sans-serif'
       ctx.fillStyle = mutedColor
       yearMap.forEach((xs, yy) => {
         if (!xs.length) return
@@ -103,9 +103,9 @@ function makeYearTierPlugin(yearAvgPrice: Map<string, number>) {
       ctx.save()
       ctx.textAlign = 'center'
       ctx.textBaseline = 'middle'
-      ctx.font = 'bold 13px sans-serif'
-      const badgeW = 36
-      const badgeH = 22
+      ctx.font = 'bold 14px sans-serif'
+      const badgeW = 40
+      const badgeH = 24
       const badgeCy = xScale.bottom - 18
       yearMap.forEach((xs, yy) => {
         if (!xs.length) return

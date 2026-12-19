@@ -95,7 +95,7 @@ export default function CacheViewer() {
   }, [level])
 
   return (
-    <div className="mx-auto max-w-screen-xl px-4 py-8 space-y-5">
+    <div className="mx-auto max-w-6xl px-4 py-8 space-y-5">
       <div>
         <h1 className="text-2xl font-bold text-[var(--text-primary)]">캐시 뷰어</h1>
         <p className="text-sm text-[var(--text-muted)] mt-1">

@@ -54,7 +54,7 @@ function PctBadge({ current, prev, label }: { current: number; prev: number; lab
   if (Math.abs(pct) < 0.05) return null
   const up = pct > 0
   return (
-    <span className="flex items-center gap-0.5 text-xs">
+    <span className="flex items-center gap-0.5 text-sm">
       <span className="text-[var(--text-muted)]">{label}</span>
       <span className={`font-medium ${up ? 'text-rose-500' : 'text-blue-500'}`}>
         {up ? '▲' : '▼'}{Math.abs(pct).toFixed(1)}%
@@ -107,7 +107,7 @@ export default function Home() {
   }, [districtList])
 
   return (
-    <div className="mx-auto max-w-screen-xl px-4 py-8">
+    <div className="mx-auto max-w-6xl px-4 py-8">
       {/* 헤더 */}
       <div className="mb-6">
         <h1 className="text-2xl font-bold text-[var(--text-primary)]">서울 부동산 현황</h1>
@@ -116,8 +116,9 @@ export default function Home() {
         )}
       </div>
 
-      {/* 서울 전체 요약 카드 */}
-      <div className="grid grid-cols-2 gap-3 mb-6 sm:grid-cols-2 lg:max-w-lg">
+      <div className="grid gap-4 lg:grid-cols-[18rem_minmax(0,46rem)] lg:items-start">
+      {/* 서울 전체 요약 카드 (데스크톱: 지도 왼쪽) */}
+      <div className="grid grid-cols-2 gap-3 lg:col-start-1 lg:row-start-1 lg:grid-cols-1">
         <SummaryCard
           title="서울 전체 거래량"
           value={summary ? formatCount(summary.count) : '-'}
@@ -135,15 +136,15 @@ export default function Home() {
       </div>
 
       {/* 구별 히트맵 지도 */}
-      <div className="rounded-xl border border-[var(--border-color)] bg-[var(--bg-surface)] overflow-hidden lg:max-w-xl">
+      <div className="rounded-xl border border-[var(--border-color)] bg-[var(--bg-surface)] overflow-hidden lg:col-start-2 lg:row-start-1">
         {/* 모드 탭 + 전월/전년 토글 */}
-        <div className="flex items-center justify-between px-4 pt-3 pb-2">
-          <div className="flex gap-1">
+        <div className="flex flex-wrap items-center justify-between gap-2 px-4 pt-3 pb-2">
+          <div className="flex flex-wrap gap-1">
             {(Object.keys(MODE_LABELS) as HeatmapMode[]).map((m) => (
               <button
                 key={m}
                 onClick={() => setMode(m)}
-                className={`px-3 py-1.5 rounded-lg text-sm font-medium transition-colors ${
+                className={`whitespace-nowrap px-3 py-1.5 rounded-lg text-sm font-medium transition-colors ${
                   mode === m
                     ? 'bg-[var(--text-primary)] text-[var(--bg-surface)]'
                     : 'text-[var(--text-secondary)] hover:bg-[var(--bg-muted)]'
@@ -161,7 +162,7 @@ export default function Home() {
                 key={cm}
                 onClick={() => setCompareMode(cm)}
                 disabled={mode === 'tier'}
-                className={`px-2.5 py-1.5 rounded-lg text-xs font-medium transition-colors ${
+                className={`whitespace-nowrap px-3 py-1.5 rounded-lg text-sm font-medium transition-colors ${
                   compareMode === cm && mode !== 'tier'
                     ? 'bg-[var(--text-primary)] text-[var(--bg-surface)]'
                     : 'text-[var(--text-secondary)] hover:bg-[var(--bg-muted)]'
@@ -182,11 +183,13 @@ export default function Home() {
         )}
       </div>
 
+      </div>
+
       {/* 지역별 월별 추이 */}
       <div className="rounded-xl border border-[var(--border-color)] bg-[var(--bg-surface)] p-4 mt-4">
-        <h2 className="text-sm font-semibold text-[var(--text-primary)] mb-3">지역별 월별 추이</h2>
+        <h2 className="text-base font-semibold text-[var(--text-primary)] mb-3">지역별 월별 추이</h2>
         <SeoulTrendChart />
-        <p className="text-[10px] text-[var(--text-muted)] mt-2">
+        <p className="text-xs text-[var(--text-muted)] mt-2">
           2021.01~최신 백필월까지 표시 · 최근 1~2개월은 신고기한 미완으로 낮게 집계될 수 있음
         </p>
       </div>
@@ -212,12 +215,12 @@ interface SummaryCardProps {
 function SummaryCard({ title, value, prevMonth, prevYear, loading }: SummaryCardProps) {
   return (
     <div className="rounded-xl border border-[var(--border-color)] bg-[var(--bg-surface)] p-4">
-      <p className="text-xs font-medium text-[var(--text-secondary)] mb-1">{title}</p>
+      <p className="text-sm font-medium text-[var(--text-secondary)] mb-1">{title}</p>
       {loading ? (
         <div className="h-7 w-24 rounded bg-[var(--bg-muted)] animate-pulse" />
       ) : (
         <>
-          <p className="text-xl font-bold text-[var(--text-primary)] leading-tight">{value}</p>
+          <p className="text-2xl font-bold text-[var(--text-primary)] leading-tight">{value}</p>
           <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 mt-1">
             {prevMonth && <PctBadge current={prevMonth.current} prev={prevMonth.prev} label="전월비" />}
             {prevYear && <PctBadge current={prevYear.current} prev={prevYear.prev} label="전년비" />}

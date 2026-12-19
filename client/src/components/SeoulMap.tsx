@@ -155,7 +155,7 @@ export default function SeoulMap({ mode, compareMode, districtMap }: Props) {
                         <tspan
                           x="0"
                           y="-8"
-                          fontSize={15}
+                          fontSize={17}
                           fontWeight={700}
                           fill="white"
                           stroke="rgba(0,0,0,0.55)"
@@ -168,7 +168,7 @@ export default function SeoulMap({ mode, compareMode, districtMap }: Props) {
                           <tspan
                             x="0"
                             y="11"
-                            fontSize={13}
+                            fontSize={14}
                             fontWeight={600}
                             fill="rgba(255,255,255,0.95)"
                             stroke="rgba(0,0,0,0.5)"
@@ -224,8 +224,8 @@ function HoverPanel({ name, data, mode, compareMode }: { name: string; data: Dis
 
   return (
     <div className="absolute top-2 right-2 rounded-lg border border-[var(--border-color)] bg-[var(--bg-surface)]/95 backdrop-blur p-3 min-w-[130px] shadow-md pointer-events-none">
-      <p className="text-sm font-bold text-[var(--text-primary)] mb-1.5">{name}</p>
-      <div className="space-y-1 text-xs">
+      <p className="text-base font-bold text-[var(--text-primary)] mb-1.5">{name}</p>
+      <div className="space-y-1 text-sm">
         <div className="flex justify-between gap-3">
           <span className="text-[var(--text-muted)]">급지</span>
           <span className="font-medium text-[var(--text-primary)]">{tierLabel}</span>
@@ -256,7 +256,7 @@ function Legend({ mode }: { mode: HeatmapMode }) {
   return (
     <div className="flex flex-wrap gap-x-4 gap-y-1.5 justify-center">
       {items.map((item) => (
-        <div key={item.label} className="flex items-center gap-1.5 text-xs text-[var(--text-secondary)]">
+        <div key={item.label} className="flex items-center gap-1.5 text-sm text-[var(--text-secondary)]">
           <span className="inline-block w-3 h-3 rounded-sm shrink-0" style={{ backgroundColor: item.fill }} />
           {item.label}
         </div>
