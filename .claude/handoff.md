@@ -1,19 +1,22 @@
 # 작업 인수인계서
 
-> 작성일: 2026-11-20
-> 브랜치: main
-> 프로젝트: 서울 아파트 실거래가 분석 앱 (D:\claude\Private\Asset)
+> 작성일: 2026-12-19
+> 브랜치: main (원격 `https://github.com/hjasd51/Asset`, 최신 커밋 `1b36abf`)
+> 프로젝트: 서울 아파트 실거래가 분석 앱 (현재 작업 폴더: `C:\Claude\Asset` — **git 저장소 아님**, 아래 참고)
 
 ---
 
-## 이번 세션 완료 작업
+## 이번 세션 완료 작업 (2026-12-19)
 
-이번 세션(2026-11-20)에서는 코드 변경 없이 인수인계서만 갱신했습니다. 아래는 직전 작업 세션(2026-10-26 ~ 10-28)의 최종 결과이며, 이전 인수인계서가 마지막 커밋 내용을 반영하지 못해 이번에 바로잡았습니다.
+**증상**: 서버를 열면 10월이 0으로 표시됨. **원인**: 오늘(12월) 기준 "2개월 전"인 2026-10 데이터가 로컬에 없었음(데이터가 `202609`까지만 있고 9월도 일부만 수집). 코드 버그 아님.
 
-- **홈 "준비 중" 영역 제거 + 지도 폭 조정** (57872cb8e): 급지 변동 콘텐츠가 추이 차트에 흡수되어 우측 placeholder가 불필요해짐 → 2열 grid를 없애고 `SeoulMap` 카드를 단독 배치(`lg:max-w-xl`)
-- **추이 차트 동 단위 드릴다운** (57872cb8e): 구를 선택하면 해당 구의 동 목록 드롭다운이 추가로 노출되고, 동까지 고르면 기존 `dong-time-series-all` API로 동 단위 추이를 그림. 백엔드 변경 없음
-- **추이 차트 연도별 급지 뱃지** (a359521ba, 9916ece15): 별도 히트맵 카드 대신 x축 연도 라벨 아래에 급지 뱃지를 표시 (폭 36 / 높이 22 / 폰트 13px)
-- **추이 차트 컨트롤** (a8d2125c6): 매매/전세 토글, 구 드릴다운, 기간(1y/3y/all), 전년비교 오버레이
+- **MOLIT API 키 재발급 후 `.env` 복구**: 회사 클라우드 소실로 기존 `.env` 분실. data.go.kr에서 재발급한 **Decoding 키**를 `C:\Claude\Asset\.env`의 `MOLIT_SERVICE_KEY`에 설정. `.env`는 `.gitignore` 대상이라 저장소에 없음. `.env.example`은 만들었으나 이름을 `.env`로 바꿔 쓴 상태라 저장소에는 없음
+- **`scripts/backfill-real-estate.js` 신규 작성** (이전에 있던 파일이 소실돼 복구): `node scripts/backfill-real-estate.js <fromYmd> [toYmd]` — 25개 구 매매/전세를 API로 받아 **기존 파일을 덮어씀**, 실패 시 3회 재시도 후 기존 파일 유지
+- **데이터 재수집**: 202607~202612, 25구 x 매매/전세 = 300건 저장, 실패 0. 12월은 947건뿐(신고기한 미완, 앱은 쓰지 않음)
+- **시계열 캐시 재생성** (`npm run build-cache`): cutoff `202607` → `202610`. 10월 서울 매매 4,599건/평당 5,422만원, 전세 9,076건 확인
+- **push 완료**: 위 변경(스크립트, 캐시 2개, 7~12월 데이터)을 `main`에 `1b36abf`로 push → Vercel/Render 자동 배포 트리거됨
+
+> 이 세션 이전(2026-10-26 ~ 11-20) 작업 요약: 홈 "준비 중" 영역 제거 + 지도 폭 조정, 추이 차트 동 드릴다운·연도별 급지 뱃지·컨트롤(매매/전세, 구 드릴다운, 기간, 전년비교). 코드 변경은 이번 세션에 없음.
 
 ---
 
@@ -33,26 +36,24 @@
 
 ---
 
-## 미완성 / WIP
-
-없음 — `git status` 기준 추적 파일 변경사항 없음.
-
-- `client/README.md` (Vite 기본 템플릿, untracked): 여러 세션째 의도적으로 커밋 제외 중. 불필요하면 삭제해도 됨
-- **미푸시 커밋 6개** (`origin/main..HEAD`): 아직 push하지 않았음. push 시 Vercel/Render 자동 배포가 트리거됨
-
----
-
 ## 다음 세션 할 일 (우선순위 순)
 
-- [ ] **동 드릴다운 실동작 검증**: 57872cb8e에서 추가된 동 드롭다운은 커밋 시점에 브라우저 검증 기록이 없음. 구 선택 → 동 선택 → 구 변경(동 초기화) → 매매/전세 전환 시 동 목록 재조회 흐름, 동 데이터가 적을 때 차트 모양, 다크모드/모바일 레이아웃 확인
-- [ ] **미푸시 커밋 push 여부 결정**: 위 검증 후 `git push origin main` (자동 배포됨 → 사용자 확인 후 진행)
-- [ ] **동 드롭다운 엣지 케이스 점검** (`SeoulTrendChart.tsx`): `dong-ranking` fetch 실패 시 드롭다운이 사라지는 점(조용한 실패), `kind` 전환 때 이미 선택된 `dong`이 새 `dongOptions`에 없을 가능성 처리 여부
-- [ ] (선택) 아파트 단위 드릴다운 검토: 백엔드 `getApartmentTimeSeriesAll`은 이미 존재, 프론트 UI만 추가하면 됨
-- [ ] (선택) 지도 카드 옆 여백 활용 여부 재논의 — 현재 `lg:max-w-xl`로 지도가 좌측에만 있고 우측은 비어 있음
+- [ ] **작업 폴더를 git 저장소로 만들기**: `C:\Claude\Asset`에 `.git`이 없음. 이번엔 원격을 임시 clone(scratchpad)해서 변경 파일만 복사해 커밋/push함. 해결책: 이 폴더에서 `git init` + `git remote add origin https://github.com/hjasd51/Asset` + `git fetch` + `git reset origin/main`(작업 파일 유지), 또는 새로 clone한 폴더로 옮겨 작업. 이 PC에는 git 사용자 설정이 없음(커밋 시 작성자 `hjasd51` 수동 지정함) → `git config --global user.name/email` 설정 필요
+- [ ] **배포 사이트에서 10월 값 확인**: Vercel(프론트)/Render(백엔드) 배포 완료 후 홈에서 10월 값이 0이 아닌지 확인. Render 무료 플랜은 첫 응답이 느릴 수 있음
+- [ ] **Render 환경변수 `MOLIT_SERVICE_KEY` 확인**: 서버가 운영 중 API를 직접 호출한다면 새로 받은 키로 맞춰져 있어야 함 (키 값은 문서에 적지 말 것)
+- [ ] **로컬 화면 확인**: 백엔드(3000)는 새 데이터로 재시작 확인됨. 프론트(5173)는 안 떠 있었음 → `npm run dev`로 띄운 뒤 `http://localhost:5173` 홈의 "2026년 10월 매매 기준" 요약·지도에 값이 나오는지 확인 (안 되면 Ctrl+Shift+R)
+- [ ] **데이터 정기 갱신 절차 정리**: 매월 `node scripts/backfill-real-estate.js <최근 2~3개월 전> ` → `npm run build-cache` → 서버 재시작 → push. 신고기한 때문에 최근 2~3개월은 매번 덮어써 다시 받을 것
+- [ ] **동 드릴다운 실동작 검증** (이전 세션에서 이월): 구 선택 → 동 선택 → 구 변경(동 초기화) → 매매/전세 전환 시 동 목록 재조회, 동 데이터가 적을 때 차트 모양, 다크모드/모바일 확인
+- [ ] **동 드롭다운 엣지 케이스** (`SeoulTrendChart.tsx`): `dong-ranking` fetch 실패 시 조용히 사라짐, `kind` 전환 때 선택된 `dong`이 새 `dongOptions`에 없을 가능성
+- [ ] (선택) 지도 카드 옆 여백 활용 여부 재논의 — 현재 `lg:max-w-xl`
 
 ---
 
 ## 메모 / 주의사항
+
+- **이 PC에서 `node`가 PATH에 없음**: 설치 경로 `C:\Program Files\nodejs\node.exe`. PowerShell은 `$env:Path += ";C:\Program Files\nodejs"`, bash는 `export PATH="$PATH:/c/Program Files/nodejs"` 후 `node`/`npm` 사용
+- **MOLIT 키는 Decoding 키**를 `.env`에 넣을 것(`lib/molitClient.js`가 그대로 사용). 샘플 문구가 남아 있으면 403이 남
+- **`.env` 확인 시 값 노출 주의**: 키 값을 출력하지 말고 길이/placeholder 포함 여부만 확인
 
 - **Bash 권한 (Windows git-bash)**: `kill`/`pkill`/`taskkill`이 차단되어 있음. 서버 재시작이 필요하면 사용자에게 직접 요청하거나 명시적 허용을 받고 `taskkill //PID <pid> //F` 사용
 - **백그라운드 서버**: `run_in_background: true` 사용 권장. 같은 포트(백엔드 3000, 클라이언트 5173)가 이미 떠 있으면 `EADDRINUSE`이므로 먼저 `netstat -ano | grep :3000`으로 확인
